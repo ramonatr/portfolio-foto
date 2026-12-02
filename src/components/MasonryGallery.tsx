@@ -55,6 +55,17 @@ export default function MasonryGallery({ images, categories }: MasonryGalleryPro
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [selectedIndex, goToPrev, goToNext]);
 
+  // Lock page scroll while the lightbox is open (keeps Safari's toolbars still)
+  const isOpen = selectedIndex !== null;
+  useEffect(() => {
+    if (!isOpen) return;
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = prev;
+    };
+  }, [isOpen]);
+
   // Preload the neighbouring images so arrow navigation feels instant
   useEffect(() => {
     if (selectedIndex === null || filteredImages.length < 2) return;

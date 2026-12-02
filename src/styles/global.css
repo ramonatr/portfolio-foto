@@ -150,6 +150,14 @@ img {
   width: 100%;
 }
 
+/* iOS Safari only tints the status-bar area from an opaque fixed header */
+@media (max-width: 768px), (hover: none) {
+  .navbar {
+    background: #f3f5ef;
+    backdrop-filter: none;
+  }
+}
+
 /* Projects hover menu (desktop) */
 .navbar__dropdown {
   position: relative;
@@ -2182,13 +2190,16 @@ img {
 /* Lightbox */
 .masonry-gallery__lightbox {
   position: fixed;
-  inset: 0;
+  top: -25vh;
+  bottom: -25vh;
+  left: 0;
+  right: 0;
   background: rgba(0, 0, 0, 0.55);
   display: flex;
   align-items: center;
   justify-content: center;
   z-index: 1000;
-  padding: calc(1rem + var(--safe-top)) 1rem calc(1rem + var(--safe-bottom));
+  padding: calc(25vh + 1rem + var(--safe-top)) 1rem calc(25vh + 1rem + var(--safe-bottom));
   backdrop-filter: blur(6px);
 }
 
@@ -2221,7 +2232,8 @@ img {
 
 .masonry-gallery__lightbox-close {
   position: fixed;
-  top: calc(1rem + var(--safe-top));
+  /* lightbox starts 25vh above the screen (and is the containing block) */
+  top: calc(25vh + 1rem + var(--safe-top));
   right: 1rem;
   z-index: 1002;
   background: rgba(255, 255, 255, 0.15);
@@ -2304,7 +2316,7 @@ img {
   }
 
   .masonry-gallery__lightbox-close {
-    top: calc(0.75rem + var(--safe-top));
+    top: calc(25vh + 0.75rem + var(--safe-top));
     right: 0.75rem;
   }
 }
