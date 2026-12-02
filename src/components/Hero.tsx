@@ -17,10 +17,10 @@ const GREETINGS = [
 ];
 
 const ORBS = [
-  { size: 400, x: 15, y: 20, color: '108, 99, 255', delay: 0, duration: 20 },
-  { size: 300, x: 70, y: 60, color: '0, 201, 167', delay: 5, duration: 25 },
-  { size: 250, x: 50, y: 80, color: '255, 107, 107', delay: 10, duration: 22 },
-  { size: 200, x: 80, y: 15, color: '255, 179, 71', delay: 3, duration: 18 },
+  { size: 400, x: 15, y: 20, color: '164, 180, 148', delay: 0, duration: 20 },
+  { size: 300, x: 70, y: 60, color: '190, 197, 173', delay: 5, duration: 25 },
+  { size: 250, x: 50, y: 80, color: '125, 144, 112', delay: 10, duration: 22 },
+  { size: 200, x: 80, y: 15, color: '164, 180, 148', delay: 3, duration: 18 },
 ];
 
 export default function Hero() {

@@ -18,7 +18,7 @@ export default function CursorGlow() {
     const animate = () => {
       currentX += (x - currentX) * 0.1;
       currentY += (y - currentY) * 0.1;
-      glow.style.transform = `translate(${currentX - 200}px, ${currentY - 200}px)`;
+      glow.style.transform = `translate(${currentX - 140}px, ${currentY - 140}px)`;
       requestAnimationFrame(animate);
     };
 

@@ -9,7 +9,7 @@ import { useInView } from '../hooks/useInView';
 export default function ProjectPage() {
   const { id } = useParams<{ id: string }>();
   const { language, t } = useLanguage();
-  const [ref, isVisible] = useInView<HTMLElement>();
+  const [ref, isVisible] = useInView<HTMLElement>(0);
   const project = projects[language].find((p) => p.id === id);
   const nextProject = project?.nextProject
     ? projects[language].find((p) => p.id === project.nextProject)
@@ -66,6 +66,12 @@ export default function ProjectPage() {
               <h4>{t.projects.duration}</h4>
               <p>{project.duration}</p>
             </div>
+            {project.contribution && project.team && (
+              <div className="project-detail__meta-item">
+                <h4>{t.projects.team}</h4>
+                <p>{project.team}</p>
+              </div>
+            )}
             <div className="project-detail__meta-item">
               <h4>{t.projects.client}</h4>
               <p>{project.client}</p>
@@ -98,6 +104,30 @@ export default function ProjectPage() {
                   ))}
                 </ul>
               )}
+            </div>
+          )}
+
+          {/* My Contribution Section */}
+          {project.contribution && project.contribution.length > 0 && (
+            <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.27s' }}>
+              <h3>{t.projects.contribution}</h3>
+              <ul>
+                {project.contribution.map((item, i) => (
+                  <li key={i} style={{ marginBottom: '0.5rem' }}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {/* Research Insights Section */}
+          {project.researchInsights && project.researchInsights.some((item) => item.trim() !== '-') && (
+            <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.28s' }}>
+              <h3>{t.projects.researchInsights}</h3>
+              <ul>
+                {project.researchInsights.filter((item) => item.trim() !== '-').map((item, i) => (
+                  <li key={i} style={{ marginBottom: '0.5rem' }}>{item}</li>
+                ))}
+              </ul>
             </div>
           )}
 
@@ -242,6 +272,12 @@ export default function ProjectPage() {
             <h4>{t.projects.duration}</h4>
             <p>{project.duration}</p>
           </div>
+          {project.contribution && project.team && (
+            <div className="project-detail__meta-item">
+              <h4>{t.projects.team}</h4>
+              <p>{project.team}</p>
+            </div>
+          )}
           {project.client && (
           <div className="project-detail__meta-item">
             <h4>{t.projects.client}</h4>
@@ -276,6 +312,30 @@ export default function ProjectPage() {
                 ))}
               </ul>
             )}
+          </div>
+        )}
+
+        {/* My Contribution Section */}
+        {project.contribution && project.contribution.length > 0 && (
+          <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.27s' }}>
+            <h3>{t.projects.contribution}</h3>
+            <ul>
+              {project.contribution.map((item, i) => (
+                <li key={i} style={{ marginBottom: '0.5rem' }}>{item}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {/* Research Insights Section */}
+        {project.researchInsights && project.researchInsights.some((item) => item.trim() !== '-') && (
+          <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.28s' }}>
+            <h3>{t.projects.researchInsights}</h3>
+            <ul>
+              {project.researchInsights.filter((item) => item.trim() !== '-').map((item, i) => (
+                <li key={i} style={{ marginBottom: '0.5rem' }}>{item}</li>
+              ))}
+            </ul>
           </div>
         )}
 

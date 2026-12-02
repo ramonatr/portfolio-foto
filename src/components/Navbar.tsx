@@ -45,6 +45,16 @@ export default function Navbar() {
         {menuOpen && (
           <li className="navbar__overlay" onClick={() => setMenuOpen(false)} />
         )}
+        <li className="navbar__close-item">
+          <button
+            className="navbar__close"
+            onClick={() => setMenuOpen(false)}
+            aria-label="Close menu"
+          >
+            <span />
+            <span />
+          </button>
+        </li>
         <li>
           <a href="#about" onClick={(e) => { e.preventDefault(); scrollTo('about'); }}>
             {t.nav.about}

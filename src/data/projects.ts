@@ -22,6 +22,7 @@ export interface Project {
   role?: string;
   duration: string;
   team: string;
+  contribution?: string[];
   client?: string;
   tools: string[];
   challenge?: string;
@@ -71,12 +72,17 @@ export const projects: Record<'en' | 'de', Project[]> = {
       thumbnail: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Safety%20First/Free%20Rock%20iPhone%2015%20Pro%20Mockup%20(Mockuuups%20Studio)%20Large.jpeg',
       color: '#FFB347',
       year: '2026',
-      overview: 'A project focused on designing an app and concept for a shuttle service that prioritizes safety, particularly for women. The project was done as group throughout the whole semester and included research, ideation, prototyping, and user testing to create a comprehensive solution that addresses the needs of the target audience.',
-      /*role: 'UI Designer',*/
-      duration: '1 Semester',
-      team: '4 UI Designer',
-      client: 'Technische Hochschule Ingolstadt',
-      tools: ['Figma, Miro'],
+      overview: 'A project focused on designing an app and concept for a shuttle service that prioritizes safety, particularly for women. The project was done as a group throughout the whole semester and included research, ideation, prototyping, and user testing to create a comprehensive solution that addresses the needs of the target audience.',
+      role: 'UX/UI Designer',
+      duration: '1 semester',
+      team: '4 UX/UI Designers',
+      contribution: [
+        'Concept and design of the shuttle information screen',
+        'Parts of the user research',
+        'Conducting the user interviews',
+      ],
+      client: 'University project, THI',
+      tools: ['Figma', 'Miro'],
       link: { url: 'https://www.figma.com/design/PRgaymShMYIp7lhqu9x9XX/Safety-First-Shuttle?node-id=0-1&t=IdCA2BpR58tev7w5-1', label: 'View Prototype' },
       challenge: 'Create an app and concept for a shuttle service that provides a safe and reliable transportation option, especially for women.',
       challengeDetails: [
@@ -101,7 +107,7 @@ export const projects: Record<'en' | 'de', Project[]> = {
         { title: 'Design', description: 'Finalizing the design based on user feedback and testing results.', icon: '🖥️' },
         
       ],
-      solution: 'An app that allows users to book a shuttle, reserve a seat, have the option of a SOS button and a shuttle service that provides a safe and reliable transportation option.',
+      solution: 'An app that allows users to book a shuttle, reserve a seat, use an SOS button and a shuttle service that provides a safe and reliable transportation option.',
       solutionDetails: [
         'Easy in-app booking and seat reservation process for users to quickly and conveniently book a shuttle ride',
         'Information Screen inside the shuttle that provides the route and other relevant information to passengers',
@@ -110,7 +116,7 @@ export const projects: Record<'en' | 'de', Project[]> = {
       ],
       keyFeatures: [
         { title: 'Shuttle Information Screen', description: 'Route, weather, time and next stop all in one place.' },
-        { title: 'On-Seat Screen', description: 'Log-In in seat reservation, SOS-Button, next stop and more relevant information.' },
+        { title: 'On-Seat Screen', description: 'Seat log-in, SOS button, next stop and other relevant information.' },
         { title: 'App', description: 'Booking and seat reservation functionality.' },
         
       ],
@@ -151,12 +157,12 @@ export const projects: Record<'en' | 'de', Project[]> = {
       thumbnail: 'https://ik.imagekit.io/pspu4pme7/Portfolio/IMG_5206.jpg',
       color: '#FF6B35',
       year: '2026',
-      overview: 'A photography portfolio showcasing coursework from the Digital Photography program at Technische Hochschule Ingolstadt. This project demonstrates mastery of composition, lighting, and visual storytelling across multiple photographic genres.',
-      role: 'Ramona',
-      duration: '1 Semester',
+      overview: 'A photography portfolio showcasing coursework from the Digital Photography program at Technische Hochschule Ingolstadt. This project explores composition, lighting, and visual storytelling across multiple photographic genres.',
+      role: 'Photographer',
+      duration: '1 semester',
       team: '1 Photographer · Instructor guidance',
-      client: 'Technische Hochschule Ingolstadt',
-      tools: ['Camera', 'Adobe Lightroom', 'Adobe Photoshop', 'Portfolio Website'],
+      client: 'University project, THI',
+      tools: ['Camera', 'Adobe Lightroom', 'Adobe Photoshop'],
       challenge: 'Create a cohesive photography portfolio that demonstrates technical proficiency and artistic vision across diverse photographic disciplines while maintaining a consistent visual aesthetic.',
       challengeDetails: [
         'Master composition techniques across different genres (nature, animal, street photography)',
@@ -179,12 +185,12 @@ export const projects: Record<'en' | 'de', Project[]> = {
         { title: 'Curation', description: 'Select best images and organize them into thematic series that tell a cohesive story.', icon: '✨' },
         //{ title: 'Presentation', description: 'Design portfolio layout and create engaging descriptions for each series.', icon: '🖼️' },
       ],
-      solution: 'Ramona developed a distinctive photographic voice by deeply exploring three distinct genres. Each category demonstrates both technical mastery and artistic sensitivity, with careful attention to composition, lighting, and emotional impact.',
+      solution: 'I developed my own photographic voice by exploring three distinct genres in depth. Each category demonstrates both technical mastery and artistic sensitivity, with careful attention to composition, lighting, and emotional impact.',
       solutionDetails: [
         'Shutterspeed Photography Series: Using long and short exposures to capture light and movement, freezing moments in time and conveying motion',
         'Portrait Photography: Capturing human subjects with attention to lighting, composition, and emotional connection',
         'Street Photography: Documenting culture and life in urban environments',
-        'Consistent editing approach: Color grading with emphasis on the subjects natural tones and overall mood',
+        'Consistent editing approach: Color grading with emphasis on the subjects\' natural tones and overall mood',
         'Thoughtful organization: Images grouped by theme with contextual descriptions',
       ],
       keyFeatures: [
@@ -205,11 +211,11 @@ export const projects: Record<'en' | 'de', Project[]> = {
         author: 'Photography Instructor',
         role: 'Technische Hochschule Ingolstadt Department of Digital Media',
       },*/
-      learnings: [
+      /*      learnings: [
         'Vision and consistency matter more than equipment — develop your unique perspective',
         'Post-processing is not cheating; it\'s part of the artistic expression and storytelling',
         'Understanding light is fundamental to all photography — practice observation daily',
-      ],
+      ],*/
       gallery: [],
       galleryWithCategories: {
         categories: ['Street Photography','Shutterspeed Photography', 'Final Assignment - Paint with the Camera'],
@@ -262,7 +268,7 @@ export const projects: Record<'en' | 'de', Project[]> = {
       year: '2026',
       overview: 'A conceptual car interface design project focused on creating an intuitive and visually appealing user experience for drivers. The design emphasizes safety, ease of use, and seamless integration of critical information and controls while minimizing distraction.',
       role: 'UI Designer',
-      duration: '1 months',
+      duration: '1 month',
       team: '1 UI Designer',
       /*client: '',*/
       tools: ['Figma'],
@@ -281,31 +287,28 @@ export const projects: Record<'en' | 'de', Project[]> = {
         'Quick operations and minimal interactions are key for safety',
       ],
       process: [
-        { title: 'Interviews & Research', description: 'Conducting friends and family about their preferences and additional online research.', icon: '🔍' },
+        { title: 'Interviews & Research', description: 'Interviewing friends and family about their preferences, plus additional online research.', icon: '🔍' },
         { title: 'User Journey & Persona', description: 'Creating user personas and mapping out the user journey.', icon: '✏️' },
         { title: 'Wireframing', description: 'Developing low-fidelity wireframes to visualize the layout and structure.', icon: '🖇️' },
         { title: 'Design', description: 'Creating high-fidelity designs with attention to detail and user experience.', icon: '🖥️' },
       ],
       solution: 'An intuitive and visually appealing car interface design that prioritizes safety and ease of use. The design features a clear information hierarchy, large buttons, and a minimal color palette to ensure quick access to critical functions without overwhelming the driver.',
       solutionDetails: [
-        'Big menu buttons on the drivers side for easy reach and readability',
+        'Big menu buttons on the driver\'s side for easy reach and readability',
         'Clear typography and iconography for quick recognition',
         'Minimalist design with a focus on essential information and controls',
         
       ],
       keyFeatures: [
-        { title: 'Side Bar', description: 'Easy to use while driving, hightlights where you are and what you can do.' },
+        { title: 'Side Bar', description: 'Easy to use while driving, highlights where you are and what you can do.' },
         { title: 'Navigation Widgets', description: 'Adjustable and easy to hide on a tap when you need to focus on the road.' },
         { title: 'Car Stats', description: 'Learn about your vehicle\'s performance and status at a glance.' },
         { title: 'Music', description: 'Scrollable playlists, recents and recommendations.' },
       ],
       results: [
-        'A customizable home screen with information about the car\'s performance and status',
-        'A Navigation screen with widgets that can be easily hidden and a search function',
-        'A music interface with scrollable playlists, recents and recommendations and also a option to search for music',
-        'A phone interface with scrollable contacts and a search function',
-        'Overall a dark and minimalist design that prioritizes safety and ease of use while driving',
-        
+        'A customizable home screen that shows the car\'s performance and status at a glance',
+        'Navigation, music and phone screens that all follow the same simple, glanceable structure',
+        'A dark, minimalist look that keeps the driver\'s focus on the road',
       ],
       
       /*learnings: [
@@ -332,24 +335,29 @@ export const projects: Record<'en' | 'de', Project[]> = {
       color: '#FF6B6B',
       year: '2025',
       overview: 'In this project the assignment was to create an app that supports younger people in their mental health wellbeing. The design focuses on creating a safe and calming digital space that encourages self-care practices and promotes mental wellness. The app features a soothing color palette, intuitive navigation, and interactive elements that foster relaxation and mindfulness.',
-      /*role: 'UI Designer',*/
-      duration: '1 Semester',
-      team: '3 UI designers',
-      client: 'Technische Hochschule Ingolstadt',
+      role: 'UX/UI Designer',
+      duration: '1 semester',
+      team: '3 UX/UI Designers',
+      contribution: [
+        'Concept and design of the Watering Plants feature',
+        'Concept and design of the Journal feature',
+        'Everything else was developed together as a team',
+      ],
+      client: 'University project, THI',
       tools: ['Figma', 'Miro', 'Photoshop'],
       link: { url: 'https://www.figma.com/proto/UI5s9QJCdH48uLWzN0gABO/MindNest-Screens-Version-Final?node-id=1-69&p=f&viewport=378%2C-511%2C0.26&t=gzKDQ3Bw0xAaSPLp-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=1%3A69&show-proto-sidebar=1&page-id=0%3A1', label: 'View Prototype' },
-      challenge: 'Create a calming safe space for people that struggle with anxiety and attacks. The app should encourage self-care practices and act like an escape from the overwhelming reality. ',
+      challenge: 'Create a calming safe space for people who struggle with anxiety and panic attacks. The app should encourage self-care practices and act like an escape from the overwhelming reality. ',
       challengeDetails: [
-        'Easy and inutive to use and navigate so the userer doesn\'t get overwhelmed from the app itself',
-        'Calming colortheme and design that creates a safe space for the users',
-        'Little task that distract the user from their anxiety and attacks and help them to relax',
+        'Easy and intuitive to use and navigate, so the user doesn\'t get overwhelmed by the app itself',
+        'Calming color theme and design that creates a safe space for the users',
+        'Small tasks that distract users from their anxiety and panic attacks and help them relax',
         'Encourage self-care practices and promote mental wellness through interactive elements',
         
       ],
       researchInsights: [
         'The most stressful things in day-to-day life include uni, work and fears about life and future and also a lack of time for yourself',
         'Anxiety/panic attacks are very common in the users environment or they have experienced them themselves',
-        'A lot of users show physical signs of anxiety and panic attacks, such as fidgeting, sweating and a biting nails',
+        'A lot of users show physical signs of anxiety and panic attacks, such as fidgeting, sweating and nail biting',
         'Communicating about feelings is difficult for a lot of users, but they also want to talk about it and share their feelings with others',
         
       ],
@@ -362,13 +370,6 @@ export const projects: Record<'en' | 'de', Project[]> = {
         
       ],
       solution: 'An app that acts like a comfort room and a safe space for people that struggle with anxiety and panic attacks. The app encourages self-care practices and promotes mental wellness through interactive elements such as a breathing screen, a journal and a plant that grows when you drink water.',
-      solutionDetails: [
-        'Interactive Room that gets the user to all the self-care tasks by clicking on the different elements in the room',
-        'Watering Plants feature that encourages users to take care of their virtual plants as a form of self-care',
-        'Journaling feature that allows users to express their thoughts and feelings in a safe space',
-        'Breathing Screen feature that guides users through breathing exercises to help manage anxiety',
-        'Plant Growth feature that provides a sense of accomplishment and motivation as users stay hydrated',
-      ],
       keyFeatures: [
         { title: 'Interactive Main Room', description: 'A central space where users can access all self-care features.' },
         { title: 'Watering Plants', description: 'Encourages users to take care of their virtual plants as a form of self-care.' },
@@ -422,17 +423,17 @@ export const projects: Record<'en' | 'de', Project[]> = {
       year: '2024',
       overview: 'The whole theme of the semester was all about Colombia. The task here was to create a website about all the things we found in research. The website serves as an engaging digital guide that highlights the country\'s unique attractions, cultural heritage, and travel tips for visitors.',
       /*role: 'UI Designer',*/
-      duration: '1 months',
+      duration: '1 month',
       team: '1 UI Designer',
-      client: 'Technische Hochschule Ingolstadt',
+      client: 'University project, THI',
       tools: ['Figma'],
       link: { url: 'https://www.figma.com/proto/teCtHk2Wxe3tBtaJtFk3JR/Kolumbien?node-id=1-2&viewport=586%2C114%2C0.1&t=rYegFmjYGhmzMsZK-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2&page-id=0%3A1', label: 'View Prototype' },
       challenge: 'Create an engaging and informative website about Colombia that effectively showcases the country\'s unique attractions, cultural heritage, and travel tips for visitors. The design needed to be visually appealing while providing a seamless user experience that encourages exploration and discovery.',
       challengeDetails: [
         'Target group: Travelers and tourists, that want to visit Colombia; Students and people interested in education, that want to learn more about Colombian culture and history; Local Colombians who value and want to share their cultural heritage',
-        'The website should provide an inviting and clear overview of the desktop apllication',
+        'The website should provide an inviting and clear overview of the desktop application',
         'Visual elements such as photos, illustrations, and icons should be integrated',
-        'All thematic areas that were also covered in the the previous assignments should be adressed and presented in a meaningful way',
+        'All thematic areas that were also covered in the previous assignments should be addressed and presented in a meaningful way',
       
       ],
       researchInsights: [
@@ -443,12 +444,12 @@ export const projects: Record<'en' | 'de', Project[]> = {
         '-',
       ],
       process: [
-        { title: 'Research', description: 'Extensive reasearch on Colombia, Bogotá and all about the culture and heritage.', icon: '🔍' },
+        { title: 'Research', description: 'Extensive research on Colombia, Bogotá and all about the culture and heritage.', icon: '🔍' },
         { title: 'Inspiration', description: 'Gathering inspiration from various sources to inform the design direction.', icon: '👥' },
         { title: 'Design', description: 'Creating wireframes and prototypes to visualize the user interface and experience.', icon: '🖥️' },
         
       ],
-      solution: 'An one-page webiste that provides an engaging and informative overview of Colombia, Bogotá and all the different cultural aspects that are shown on the website.',
+      solution: 'A one-page website that provides an engaging and informative overview of Colombia, Bogotá and all the different cultural aspects that are shown on the website.',
       solutionDetails: [
         'Images that underline the aspects mentioned in the text and make the website more engaging',
         'A clear structure that allows users to easily navigate through the different sections of the website',
@@ -456,19 +457,14 @@ export const projects: Record<'en' | 'de', Project[]> = {
         'A design that invites users to explore and discover more about Colombia',
       ],
       keyFeatures: [
-        { title: 'Map of Colombia', description: 'Showcase of the most important places of the Country.' },
+        { title: 'Map of Colombia', description: 'Showcase of the most important places in the country.' },
         { title: 'Plane throughout', description: 'A plane leading the user through the website.' },
         { title: 'Hovering Effects', description: 'Interactive elements that respond to user hover actions.' },
         
       ],
       results: [
-        'Section about Bogotá that provides an overview of the city and its main attractions',
-        'Arts & Handcrafts section that showcases the artistic traditions and craftsmanship of Colombia',
-        'Nature & Landscape section that highlights the natural wonders of Colombia, including its diverse ecosystems and breathtaking landscapes',
-        'Section about Historical Places that explores Colombia\'s history and cultural heritage through its iconic landmarks and historical sites',
-        'Traditions & Festivals section that celebrates the vibrant cultural traditions and festivals of Colombia',
-        'Music & Dance section that showcases the musical heritage and dance traditions of Colombia',
-        'Section about the culinary delights of Colombia that shows five of the most traditional dishes of the country',
+        'A one-page website with seven themed sections: Bogotá, arts & handcrafts, nature & landscapes, historical places, traditions & festivals, music & dance, and food',
+        'Each section pairs short texts with images, so visitors can explore Colombian culture at their own pace',
       ],
       /*testimonial: {
         quote: 'Ramona didn\'t just design an app — they designed a learning experience. The gamification feels natural, not gimmicky, and the micro-learning approach has genuinely changed how I study.',
@@ -504,7 +500,7 @@ export const projects: Record<'en' | 'de', Project[]> = {
       color: '#FF6B35',
       year: '2024',
       overview: 'Ein Fotografie-Portfolio, das Kursarbeiten aus dem Digitalfotografie-Programm der Technischen Hochschule Ingolstadt  präsentiert. Dieses Projekt demonstriert Meisterschaft in Komposition, Beleuchtung und visuelles Storytelling über mehrere fotografische Genres.',
-      role: 'Ramona',
+      role: 'Photographer',
       duration: '1 Semester',
       team: '1 Fotograf · Betreuung durch Dozenten',
       client: 'Technische Hochschule Ingolstadt',

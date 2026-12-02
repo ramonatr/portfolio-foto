@@ -31,6 +31,9 @@ export interface Translations {
     role: string;
     duration: string;
     client: string;
+    team: string;
+    contribution: string;
+    researchInsights: string;
     link: string;
     tools: string;
     challenge: string;
@@ -68,36 +71,35 @@ const en: Translations = {
   hero: {
     greeting: 'Hello, I\'m',
     name: 'Ramona',
-    title: 'UX Designer',
+    title: 'UX/UI Designer',
     subtitle: 'I design clear digital experiences that link user needs with business goals. Through a human-centered process, I turn complex challenges into elegant, accessible products.',
     cta: 'View My Work',
   },
   about: {
     sectionTitle: 'About Me',
     description: [
-      'Hi and welcome to my Portfolio!',
-      'My name is Ramona, i\'m 23 years old and currently studying UXD in the 4th semester.',
-      'I believe great design starts with understanding people. As a UX Design student, I enjoy exploring user needs, asking questions, and transforming insights into thoughtful digital experiences. My work combines analytical thinking with creativity, and I love collaborating across disciplines to create products that are both functional and enjoyable to use.',
-      'I\'m currently looking for opportunities to grow as a UX designer and contribute to meaningful projects.',
+      'Hi, I\'m Ramona! I\'m 24 and study User Experience Design at Technische Hochschule Ingolstadt, currently in my 6th semester.',
+      'I believe great design starts with understanding people. I love asking questions, exploring user needs and turning insights into digital experiences that are both functional and enjoyable to use.',
+      'Outside of uni, you\'ll find me at the gym, out running, or following motorsport, a love for cars I got from my dad.',
     ],
   },
   skills: {
     sectionTitle: 'What I Do',
     items: [
       {
-        title: 'UX Research',
-        description: 'User interviews, surveys, usability testing, persona development, and journey mapping to uncover deep user insights.',
-        icon: '🔍',
-      },
-      {
         title: 'UI Design',
-        description: 'I care about getting the details right — clean layouts, solid typography, and design systems that actually hold together across a whole product.',
+        description: 'Clean layouts, clear visual hierarchy and solid typography. I build interfaces and design systems that stay consistent across a whole product.',
         icon: '🎨',
       },
       {
         title: 'Prototyping & Interaction Design',
-        description: 'I like getting the small details right, the little animations and interactions that make an interface feel good to use. I work through everything from rough wireframes to clickable prototypes in Figma.',
+        description: 'I love the small moments, the animations and interactions that make an interface feel good to use. In Figma, I take ideas from rough wireframes to clickable prototypes.',
         icon: '✨',
+      },
+      {
+        title: 'UX Research',
+        description: 'I start by listening. Interviews, surveys and usability tests help me understand what people actually need, and personas and journey maps turn those insights into a clear direction.',
+        icon: '🔍',
       },
       /*{
         title: 'Prototyping',
@@ -124,7 +126,10 @@ const en: Translations = {
     overview: 'Overview',
     role: 'Role',
     duration: 'Duration',
-    client: 'Client',
+    client: 'Context',
+    team: 'Team',
+    contribution: 'My Contribution',
+    researchInsights: 'Research Insights',
     link: 'Link',
     tools: 'Tools',
     challenge: 'The Challenge',
@@ -133,7 +138,7 @@ const en: Translations = {
   },
   smallProjects: {
     sectionTitle: 'Small Private Projects',
-    sectionSubtitle: 'A little collection of private, smaller ideas like posters, quick visual experiments, and moodboards that grew alongside the main portfolio.',
+    sectionSubtitle: 'Side projects and quick experiments: posters, visual studies and moodboards I made outside of university.',
     viewProject: 'Open Project',
     backToProjects: '← Back to Overview',
     overview: 'Overview',
@@ -142,13 +147,13 @@ const en: Translations = {
   },
   contact: {
     sectionTitle: 'Let\'s Connect',
-    description: 'I\'m always open to discussing new opportunities, creative ideas, or ways to bring your vision to life. Let\'s create something amazing together.',
+    description: 'I\'m currently looking for a working student position in UX/UI design. If you think I\'d be a good fit for your team, I\'d love to hear from you.',
     email: 'Send an Email',
     linkedin: 'Connect on LinkedIn',
   },
   footer: {
     copyright: '© 2026 Ramona. All rights reserved.',
-    madeWith: 'Designed with passion',
+    madeWith: 'Designed with love',
   },
 };
 
@@ -162,7 +167,7 @@ const de: Translations = {
   hero: {
     greeting: 'Hallo, ich bin',
     name: 'Ramona',
-    title: 'UX Designerin',
+    title: 'UX/UI Designerin',
     subtitle: 'Ich gestalte klare digitale Erlebnisse, die Nutzerbedürfnisse und Geschäftsziele miteinander verbinden. Mit einem menschenzentrierten Ansatz mache ich komplexe Herausforderungen elegant und zugänglich.',
     cta: 'Meine Arbeiten ansehen',
   },
@@ -170,7 +175,7 @@ const de: Translations = {
     sectionTitle: 'Über Mich',
     description: [
       'Hi und herzlich willkommen zu meinem Portfolio!!',
-      'Mein Name ist Ramona, ich bin 23 Jahre alt und studiere derzeit UX-Design im 4. Semester.',
+      'Mein Name ist Ramona, ich bin 24 Jahre alt und studiere derzeit UX-Design im 6. Semester.',
       'Außerhalb der Uni mache ich sehr gerne Sport und gehe ins Fitnessstudio, außerdem habe ich vor Kurzem angefangen zu laufen.',
       'Weitere Interessen von mir sind natürlich kreativ zu sein auf vielfältige Weise, meine Liebe und Begeisterung für Autos und Motorsport, die ich von meinem Papa habe, und idealerweise eine Kombination aus beidem!',
     ],
@@ -179,19 +184,19 @@ const de: Translations = {
     sectionTitle: 'Was Ich Mache',
     items: [
       {
-        title: 'UX Research',
-        description: 'Nutzerinterviews, Umfragen, Usability-Tests, Persona-Entwicklung und Journey Mapping für tiefe Nutzereinblicke.',
-        icon: '🔍',
-      },
-      {
         title: 'UI Design',
-        description: 'Pixelgenaues Interface-Design mit Fokus auf visuelle Hierarchie, Typografie und kohärente Designsysteme.',
+        description: 'Klare Layouts, eine saubere visuelle Hierarchie und gute Typografie. Ich gestalte Interfaces und Designsysteme, die über ein ganzes Produkt hinweg stimmig bleiben.',
         icon: '🎨',
       },
       {
         title: 'Prototyping & Interaction Design',
-        description: 'Entwicklung aussagekräftiger Mikrointeraktionen und Animationen, die das Nutzererlebnis verbessern und die Nutzer begeistern. Von Low-Fidelity-Wireframes bis hin zu interaktiven High-Fidelity-Prototypen unter Verwendung von Figma, Sketch und Adobe XD.',
+        description: 'Ich liebe die kleinen Momente: Animationen und Interaktionen, durch die sich ein Interface gut anfühlt. In Figma bringe ich Ideen vom groben Wireframe bis zum klickbaren Prototyp.',
         icon: '✨',
+      },
+      {
+        title: 'UX Research',
+        description: 'Am Anfang steht das Zuhören. Interviews, Umfragen und Usability-Tests zeigen mir, was Menschen wirklich brauchen, und Personas und Journey Maps machen daraus eine klare Richtung.',
+        icon: '🔍',
       },
       /*{
         title: 'Prototyping',
@@ -218,7 +223,10 @@ const de: Translations = {
     overview: 'Überblick',
     role: 'Rolle',
     duration: 'Dauer',
-    client: 'Kunde',
+    client: 'Kontext',
+    team: 'Team',
+    contribution: 'Mein Beitrag',
+    researchInsights: 'Research-Erkenntnisse',
     link: 'Link',
     tools: 'Tools',
     challenge: 'Die Herausforderung',
@@ -227,7 +235,7 @@ const de: Translations = {
   },
   smallProjects: {
     sectionTitle: 'Kleine Private Projekte',
-    sectionSubtitle: 'Eine kleine Sammlung privater, kleiner Ideen wie Poster, schnelle visuelle Experimente und Moodboards, die neben dem Hauptportfolio entstanden sind.',
+    sectionSubtitle: 'Nebenprojekte und schnelle Experimente: Poster, visuelle Studien und Moodboards, die neben der Uni entstanden sind.',
     viewProject: 'Projekt öffnen',
     backToProjects: '← Zurück zur Übersicht',
     overview: 'Überblick',
@@ -236,13 +244,13 @@ const de: Translations = {
   },
   contact: {
     sectionTitle: 'Kontakt aufnehmen',
-    description: 'Ich freue mich immer über neue Möglichkeiten, kreative Ideen oder Wege, Ihre Vision zum Leben zu erwecken. Lassen Sie uns gemeinsam etwas Großartiges schaffen.',
+    description: 'Ich suche aktuell eine Werkstudentenstelle im Bereich UX/UI Design. Wenn Sie denken, dass ich gut in Ihr Team passe, freue ich mich auf Ihre Nachricht.',
     email: 'E-Mail senden',
     linkedin: 'Auf LinkedIn vernetzen',
   },
   footer: {
     copyright: '© 2026 Ramona. Alle Rechte vorbehalten.',
-    madeWith: 'Mit Leidenschaft gestaltet',
+    madeWith: 'Mit Liebe gestaltet',
   },
 };
 

@@ -9,7 +9,7 @@ import { useInView } from '../hooks/useInView';
 export default function SmallProjectPage() {
   const { id } = useParams<{ id: string }>();
   const { language, t } = useLanguage();
-  const [ref, isVisible] = useInView<HTMLElement>();
+  const [ref, isVisible] = useInView<HTMLElement>(0);
   const project = smallProjects[language].find((item) => item.id === id);
   const nextProject = project?.nextProject
     ? smallProjects[language].find((item) => item.id === project.nextProject)
