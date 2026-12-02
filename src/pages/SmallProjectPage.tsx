@@ -22,7 +22,7 @@ export default function SmallProjectPage() {
   if (!project) {
     return (
       <div className="project-detail" style={{ textAlign: 'center', padding: '10rem 2rem' }}>
-        <h2>Project not found</h2>
+        <h2>{t.projects.notFound}</h2>
         <Link to="/" style={{ color: 'var(--color-accent)', marginTop: '1rem', display: 'inline-block' }}>
           {t.smallProjects.backToProjects}
         </Link>
@@ -73,7 +73,7 @@ export default function SmallProjectPage() {
 
         {project.gallery && project.gallery.length > 0 && (
           <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.3s' }}>
-            <h3>Gallery</h3>
+            <h3>{t.projects.gallery}</h3>
             <MasonryGallery images={project.gallery.map((img) => ({ ...img, category: 'Gallery' }))} categories={['Gallery']} />
           </div>
         )}
@@ -81,7 +81,7 @@ export default function SmallProjectPage() {
       
       {nextProject && (
         <div className={`project-detail__next fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ padding: '3rem 2rem', textAlign: 'center', borderTop: '1px solid var(--color-border)', transitionDelay: '0.6s' }}>
-        <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>Next Project</p>
+        <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>{t.projects.nextProject}</p>
         <Link to={`/small-project/${nextProject.id}`} style={{ display: 'inline-block', color: 'var(--color-accent)', fontSize: '1.25rem', fontWeight: '600' }}>
           {nextProject.title} →
         </Link>

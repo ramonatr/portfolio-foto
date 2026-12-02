@@ -25,8 +25,8 @@ const LANGUAGES = [
 
 export default function TrustBanner() {
   const { language } = useLanguage();
-  const softwareLabel = language === 'de' ? 'Übersicht von Software, die ich kann' : 'Overview of software I know';
-  const languageLabel = language === 'de' ? 'Übersicht von Programmiersprachen, die ich kenne' : 'Overview of programming languages I know';
+  const softwareLabel = language === 'de' ? 'Software, mit der ich arbeite' : 'Overview of software I know';
+  const languageLabel = language === 'de' ? 'Programmiersprachen, die ich kenne' : 'Overview of programming languages I know';
 
   const softwareItems = [...SOFTWARE, ...SOFTWARE, ...SOFTWARE];
   const languageItems = [...LANGUAGES, ...LANGUAGES, ...LANGUAGES];

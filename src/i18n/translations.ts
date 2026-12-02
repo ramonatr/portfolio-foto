@@ -39,6 +39,14 @@ export interface Translations {
     challenge: string;
     solution: string;
     results: string;
+    process: string;
+    keyFeatures: string;
+    keyLearnings: string;
+    gallery: string;
+    gallerySubtitle: string;
+    photoGallery: string;
+    nextProject: string;
+    notFound: string;
   };
   smallProjects: {
     sectionTitle: string;
@@ -132,9 +140,17 @@ const en: Translations = {
     researchInsights: 'Research Insights',
     link: 'Link',
     tools: 'Tools',
-    challenge: 'The Challenge',
-    solution: 'The Solution',
-    results: 'Results & Impact',
+    challenge: 'Challenge',
+    solution: 'Solution',
+    results: 'Results',
+    process: 'Process',
+    keyFeatures: 'Key Features',
+    keyLearnings: 'Key Learnings',
+    gallery: 'Gallery',
+    gallerySubtitle: 'Visual highlights from the project',
+    photoGallery: 'Photography Gallery',
+    nextProject: 'Next Project',
+    notFound: 'Project not found',
   },
   smallProjects: {
     sectionTitle: 'Small Private Projects',
@@ -172,16 +188,15 @@ const de: Translations = {
     cta: 'Meine Arbeiten ansehen',
   },
   about: {
-    sectionTitle: 'Über Mich',
+    sectionTitle: 'Über mich',
     description: [
-      'Hi und herzlich willkommen zu meinem Portfolio!!',
-      'Mein Name ist Ramona, ich bin 24 Jahre alt und studiere derzeit UX-Design im 6. Semester.',
-      'Außerhalb der Uni mache ich sehr gerne Sport und gehe ins Fitnessstudio, außerdem habe ich vor Kurzem angefangen zu laufen.',
-      'Weitere Interessen von mir sind natürlich kreativ zu sein auf vielfältige Weise, meine Liebe und Begeisterung für Autos und Motorsport, die ich von meinem Papa habe, und idealerweise eine Kombination aus beidem!',
+      'Hi, ich bin Ramona! Ich bin 24 und studiere User Experience Design an der Technischen Hochschule Ingolstadt, aktuell im 6. Semester.',
+      'Für mich beginnt gutes Design damit, Menschen zu verstehen. Ich stelle gerne Fragen, erkunde die Bedürfnisse von Nutzer:innen und mache aus Erkenntnissen digitale Erlebnisse, die funktionieren und Freude machen.',
+      'Außerhalb der Uni findet man mich im Fitnessstudio, beim Laufen oder beim Motorsport, die Liebe zu Autos habe ich von meinem Papa.',
     ],
   },
   skills: {
-    sectionTitle: 'Was Ich Mache',
+    sectionTitle: 'Was ich mache',
     items: [
       {
         title: 'UI Design',
@@ -217,7 +232,7 @@ const de: Translations = {
   },
   projects: {
     sectionTitle: 'Ausgewählte Projekte',
-    sectionSubtitle: 'Eine Auswahl aktueller Arbeiten, die meinen Designprozess und Problemlösungsansatz zeigen.',
+    sectionSubtitle: 'Eine Auswahl aktueller Arbeiten, die meinen Designprozess und meine Herangehensweise an Probleme zeigen.',
     viewProject: 'Case Study ansehen',
     backToProjects: '← Zurück zu Projekten',
     overview: 'Überblick',
@@ -229,12 +244,20 @@ const de: Translations = {
     researchInsights: 'Research-Erkenntnisse',
     link: 'Link',
     tools: 'Tools',
-    challenge: 'Die Herausforderung',
-    solution: 'Die Lösung',
-    results: 'Ergebnisse & Impact',
+    challenge: 'Herausforderung',
+    solution: 'Lösung',
+    results: 'Ergebnisse',
+    process: 'Prozess',
+    keyFeatures: 'Key Features',
+    keyLearnings: 'Key Learnings',
+    gallery: 'Galerie',
+    gallerySubtitle: 'Visuelle Highlights aus dem Projekt',
+    photoGallery: 'Fotogalerie',
+    nextProject: 'Nächstes Projekt',
+    notFound: 'Projekt nicht gefunden',
   },
   smallProjects: {
-    sectionTitle: 'Kleine Private Projekte',
+    sectionTitle: 'Kleine private Projekte',
     sectionSubtitle: 'Nebenprojekte und schnelle Experimente: Poster, visuelle Studien und Moodboards, die neben der Uni entstanden sind.',
     viewProject: 'Projekt öffnen',
     backToProjects: '← Zurück zur Übersicht',

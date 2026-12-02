@@ -22,7 +22,7 @@ export default function ProjectPage() {
   if (!project) {
     return (
       <div className="project-detail" style={{ textAlign: 'center', padding: '10rem 2rem' }}>
-        <h2>Project not found</h2>
+        <h2>{t.projects.notFound}</h2>
         <Link to="/" style={{ color: 'var(--color-accent)', marginTop: '1rem', display: 'inline-block' }}>
           {t.projects.backToProjects}
         </Link>
@@ -95,7 +95,7 @@ export default function ProjectPage() {
           {/* Challenge Section */}
           {project.challenge && (
             <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.25s' }}>
-              <h3>Challenge</h3>
+              <h3>{t.projects.challenge}</h3>
               <p>{project.challenge}</p>
               {project.challengeDetails && (
                 <ul style={{ marginTop: '1rem' }}>
@@ -134,7 +134,7 @@ export default function ProjectPage() {
           {/* Solution Section */}
           {project.solution && (
             <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.3s' }}>
-              <h3>Solution</h3>
+              <h3>{t.projects.solution}</h3>
               <p>{project.solution}</p>
               {project.solutionDetails && (
                 <ul style={{ marginTop: '1rem' }}>
@@ -149,7 +149,7 @@ export default function ProjectPage() {
           {/* Process Section */}
           {project.process && (
             <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.35s' }}>
-              <h3>Process</h3>
+              <h3>{t.projects.process}</h3>
               <div className="project-detail__process">
                 {project.process.map((step, i) => (
                   <div key={i} className="project-detail__process-step" style={{ transitionDelay: `${0.05 + i * 0.05}s` }}>
@@ -165,7 +165,7 @@ export default function ProjectPage() {
           {/* Key Features Section */}
           {project.keyFeatures && (
             <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.4s' }}>
-              <h3>Key Features</h3>
+              <h3>{t.projects.keyFeatures}</h3>
               <div className="project-detail__features-grid">
                 {project.keyFeatures.map((feature, i) => (
                   <div key={i} className="project-detail__feature-card" style={{ transitionDelay: `${0.1 + i * 0.05}s` }}>
@@ -180,7 +180,7 @@ export default function ProjectPage() {
           {/* Results Section */}
           {project.results && (
             <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.45s' }}>
-              <h3>Results</h3>
+              <h3>{t.projects.results}</h3>
               <ul style={{ marginTop: '1rem' }}>
                 {project.results.map((result, i) => (
                   <li key={i} style={{ marginBottom: '0.75rem' }}>{result}</li>
@@ -205,7 +205,7 @@ export default function ProjectPage() {
           {/* Learnings Section */}
           {project.learnings && (
             <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.55s' }}>
-              <h3>Key Learnings</h3>
+              <h3>{t.projects.keyLearnings}</h3>
               <ul style={{ marginTop: '1rem' }}>
                 {project.learnings.map((learning, i) => (
                   <li key={i} style={{ marginBottom: '0.75rem' }}>{learning}</li>
@@ -216,7 +216,7 @@ export default function ProjectPage() {
 
           {/* Gallery Section */}
           <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.6s' }}>
-            <h3>Photography Gallery</h3>
+            <h3>{t.projects.photoGallery}</h3>
             <MasonryGallery images={images} categories={categories} />
           </div>
         </div>
@@ -224,7 +224,7 @@ export default function ProjectPage() {
         {/* Next Project */}
         {nextProject && (
           <div className={`project-detail__next fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ padding: '3rem 2rem', textAlign: 'center', borderTop: '1px solid var(--color-border)', transitionDelay: '0.6s' }}>
-            <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>Next Project</p>
+            <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>{t.projects.nextProject}</p>
             <Link to={`/project/${nextProject.id}`} style={{ display: 'inline-block', color: 'var(--color-accent)', fontSize: '1.25rem', fontWeight: '600' }}>
               {nextProject.title} →
             </Link>
@@ -303,7 +303,7 @@ export default function ProjectPage() {
         {/* Challenge Section */}
         {project.challenge && (
           <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.25s' }}>
-            <h3>Challenge</h3>
+            <h3>{t.projects.challenge}</h3>
             <p>{project.challenge}</p>
             {project.challengeDetails && (
               <ul style={{ marginTop: '1rem' }}>
@@ -342,7 +342,7 @@ export default function ProjectPage() {
         {/* Solution Section */}
         {project.solution && (
           <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.3s' }}>
-            <h3>Solution</h3>
+            <h3>{t.projects.solution}</h3>
             <p>{project.solution}</p>
             {project.solutionDetails && (
               <ul style={{ marginTop: '1rem' }}>
@@ -357,7 +357,7 @@ export default function ProjectPage() {
         {/* Process Section */}
         {project.process && (
           <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.35s' }}>
-            <h3>Process</h3>
+            <h3>{t.projects.process}</h3>
             <div className="project-detail__process">
               {project.process.map((step, i) => (
                 <div key={i} className="project-detail__process-step" style={{ transitionDelay: `${0.05 + i * 0.05}s` }}>
@@ -373,7 +373,7 @@ export default function ProjectPage() {
         {/* Key Features Section */}
         {project.keyFeatures && (
           <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.4s' }}>
-            <h3>Key Features</h3>
+            <h3>{t.projects.keyFeatures}</h3>
             <div className="project-detail__features-grid">
               {project.keyFeatures.map((feature, i) => (
                 <div key={i} className="project-detail__feature-card" style={{ transitionDelay: `${0.1 + i * 0.05}s` }}>
@@ -388,7 +388,7 @@ export default function ProjectPage() {
         {/* Results Section */}
         {project.results && (
           <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.45s' }}>
-            <h3>Results</h3>
+            <h3>{t.projects.results}</h3>
             <ul style={{ marginTop: '1rem' }}>
               {project.results.map((result, i) => (
                 <li key={i} style={{ marginBottom: '0.75rem' }}>{result}</li>
@@ -413,7 +413,7 @@ export default function ProjectPage() {
         {/* Learnings Section */}
         {project.learnings && (
           <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.55s' }}>
-            <h3>Key Learnings</h3>
+            <h3>{t.projects.keyLearnings}</h3>
             <ul style={{ marginTop: '1rem' }}>
               {project.learnings.map((learning, i) => (
                 <li key={i} style={{ marginBottom: '0.75rem' }}>{learning}</li>
@@ -425,8 +425,8 @@ export default function ProjectPage() {
         {/* Gallery Section */}
         {project.gallery && project.gallery.length > 0 && (
           <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.6s' }}>
-            <h3>Gallery</h3>
-            <p style={{ marginBottom: '1.5rem', color: 'var(--color-text-secondary)' }}>Visual highlights from the project</p>
+            <h3>{t.projects.gallery}</h3>
+            <p style={{ marginBottom: '1.5rem', color: 'var(--color-text-secondary)' }}>{t.projects.gallerySubtitle}</p>
             <MasonryGallery
               images={project.gallery.map(img => ({ ...img, category: 'Gallery' }))}
               categories={['Gallery']}
@@ -439,7 +439,7 @@ export default function ProjectPage() {
       {/* Next Project */}
       {nextProject && (
         <div className={`project-detail__next fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ padding: '3rem 2rem', textAlign: 'center', borderTop: '1px solid var(--color-border)', transitionDelay: '0.6s' }}>
-          <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>Next Project</p>
+          <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>{t.projects.nextProject}</p>
           <Link to={`/project/${nextProject.id}`} style={{ display: 'inline-block', color: 'var(--color-accent)', fontSize: '1.25rem', fontWeight: '600' }}>
             {nextProject.title} →
           </Link>

@@ -3,7 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useLanguage } from '../i18n/LanguageContext';
 
 export default function Navbar() {
-  const { t } = useLanguage();
+  const { t, language, setLanguage } = useLanguage();
   const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
@@ -75,24 +75,24 @@ export default function Navbar() {
             {t.nav.contact}
           </a>
         </li>
-        {/*
         <li>
           <div className="lang-switch">
             <button
               className={`lang-switch__btn${language === 'en' ? ' lang-switch__btn--active' : ''}`}
               onClick={() => setLanguage('en')}
+              aria-pressed={language === 'en'}
             >
               EN
             </button>
             <button
               className={`lang-switch__btn${language === 'de' ? ' lang-switch__btn--active' : ''}`}
               onClick={() => setLanguage('de')}
+              aria-pressed={language === 'de'}
             >
               DE
             </button>
           </div>
         </li>
-        */}
       </ul>
     </nav>
   );
