@@ -7,6 +7,17 @@ interface GalleryImage {
   category: string;
 }
 
+// ImageKit can resize on the fly: request only the size we actually display.
+function ik(src: string, transform: string) {
+  if (!src.includes('ik.imagekit.io')) return src;
+  return `${src}${src.includes('?') ? '&' : '?'}tr=${transform}`;
+}
+
+const GRID_WIDTHS = [400, 600, 900];
+const gridSrcSet = (src: string) =>
+  GRID_WIDTHS.map((w) => `${ik(src, `w-${w},q-80`)} ${w}w`).join(', ');
+const lightboxSrc = (src: string) => ik(src, 'w-2000,q-85');
+
 interface MasonryGalleryProps {
   images: GalleryImage[];
   categories: string[];
@@ -44,6 +55,16 @@ export default function MasonryGallery({ images, categories }: MasonryGalleryPro
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [selectedIndex, goToPrev, goToNext]);
 
+  // Preload the neighbouring images so arrow navigation feels instant
+  useEffect(() => {
+    if (selectedIndex === null || filteredImages.length < 2) return;
+    const n = filteredImages.length;
+    [selectedIndex - 1, selectedIndex + 1].forEach((i) => {
+      const img = new Image();
+      img.src = lightboxSrc(filteredImages[(i + n) % n].src);
+    });
+  }, [selectedIndex, filteredImages]);
+
   return (
     <div className="masonry-gallery">
       {categories.length > 1 && (
@@ -63,15 +84,19 @@ export default function MasonryGallery({ images, categories }: MasonryGalleryPro
       <div className="masonry-gallery__grid">
         {filteredImages.map((img, i) => (
           <div
-            key={i}
+            key={img.src}
             className="masonry-gallery__item"
             onClick={() => setSelectedIndex(i)}
           >
             <img
-              src={img.src}
+              src={ik(img.src, 'w-600,q-80')}
+              srcSet={gridSrcSet(img.src)}
+              sizes="(max-width: 768px) 50vw, 300px"
               alt={img.caption}
               className="masonry-gallery__image"
-              loading="lazy"
+              loading={i < 6 ? 'eager' : 'lazy'}
+              decoding="async"
+              onLoad={(e) => e.currentTarget.classList.add('is-loaded')}
             />
             <div className="masonry-gallery__overlay">
               <p className="masonry-gallery__item-caption">{img.caption}</p>
@@ -108,9 +133,11 @@ export default function MasonryGallery({ images, categories }: MasonryGalleryPro
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12" /></svg>
             </button>
             <img
-              src={selectedImage.src}
+              key={selectedImage.src}
+              src={lightboxSrc(selectedImage.src)}
               alt={selectedImage.caption}
               className="masonry-gallery__lightbox-image"
+              decoding="async"
             />
             <p className="masonry-gallery__lightbox-caption">
               {selectedImage.caption}

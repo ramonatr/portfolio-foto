@@ -139,7 +139,7 @@ const projectsEn: Project[] = [
       ],*/
       gallery: [
         { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Safety%20First/iPhone%2016%20-%201.jpg', caption: 'App - Booking' },
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Safety%20First/iPhone%2016%20-%201.jpg', caption: 'App - Seat Log-In' },
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Safety%20First/Anmeldung%202.jpg?updatedAt=1782644379808', caption: 'App - Seat Log-In' },
         { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Safety%20First/Big%20Screen%202.jpg', caption: 'Shuttle Information Screen' },
         { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Safety%20First/Small%20Screen%203.jpg', caption: 'On-Seat Screen - Overview' },
         { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Safety%20First/Small%20Screen%202.jpg', caption: 'On-Seat Screen - Seat Log-In' },
