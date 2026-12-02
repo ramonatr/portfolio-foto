@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useLanguage } from '../i18n/LanguageContext';
+import { projects, smallProjects } from '../data/projects';
 
 export default function Navbar() {
   const { t, language, setLanguage } = useLanguage();
@@ -9,6 +10,12 @@ export default function Navbar() {
   const navigate = useNavigate();
 
   const isHome = location.pathname === '/';
+
+  // Close menus after picking a project (drop focus so :focus-within releases the dropdown)
+  const closeDropdown = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    setMenuOpen(false);
+    e.currentTarget.blur();
+  };
 
   const scrollTo = (id: string) => {
     setMenuOpen(false);
@@ -65,10 +72,36 @@ export default function Navbar() {
             Skills
           </a>
         </li>
-        <li>
-          <a href="#projects" onClick={(e) => { e.preventDefault(); scrollTo('projects'); }}>
+        <li className="navbar__dropdown">
+          <a href="#projects" onClick={(e) => { e.preventDefault(); scrollTo('projects'); }} aria-haspopup="true">
             {t.nav.projects}
           </a>
+          <div className="navbar__dropdown-menu">
+            <div className="navbar__dropdown-inner">
+              <p className="navbar__dropdown-label">{t.projects.sectionTitle}</p>
+              <ul>
+                {projects[language].map((p) => (
+                  <li key={p.id}>
+                    <Link to={`/project/${p.id}`} onClick={closeDropdown}>
+                      <span className="navbar__dropdown-title">{p.title}</span>
+                      <span className="navbar__dropdown-meta">{p.category}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <p className="navbar__dropdown-label">{t.smallProjects.sectionTitle}</p>
+              <ul>
+                {smallProjects[language].map((p) => (
+                  <li key={p.id}>
+                    <Link to={`/small-project/${p.id}`} onClick={closeDropdown}>
+                      <span className="navbar__dropdown-title">{p.title}</span>
+                      <span className="navbar__dropdown-meta">{p.category}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </li>
         <li>
           <a href="#contact" onClick={(e) => { e.preventDefault(); scrollTo('contact'); }}>

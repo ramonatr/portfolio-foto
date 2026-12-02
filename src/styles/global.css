@@ -27,6 +27,8 @@
   --font-body: 'Arboria', sans-serif;
   --font-roca: 'Roca', serif;
   --max-width: 1200px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
   --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -39,6 +41,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  background-color: #eef1e8;
 }
 
 body {
@@ -87,7 +90,7 @@ img {
   left: 0;
   right: 0;
   z-index: 100;
-  padding: 1.25rem 2rem;
+  padding: calc(1.25rem + var(--safe-top)) 2rem 1.25rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -145,6 +148,98 @@ img {
 
 .navbar__links a:hover::after {
   width: 100%;
+}
+
+/* Projects hover menu (desktop) */
+.navbar__dropdown {
+  position: relative;
+}
+
+.navbar__dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  padding-top: 1.1rem; /* hover bridge between link and panel */
+  transform: translate(-50%, 6px);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+  z-index: 110;
+}
+
+.navbar__dropdown:hover .navbar__dropdown-menu,
+.navbar__dropdown:focus-within .navbar__dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translate(-50%, 0);
+}
+
+.navbar__dropdown-inner {
+  width: 320px;
+  max-height: calc(100vh - 7rem);
+  overflow-y: auto;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(31, 43, 28, 0.12);
+  padding: 0.75rem;
+}
+
+.navbar__dropdown-inner ul {
+  list-style: none;
+  margin-bottom: 0.5rem;
+}
+
+.navbar__dropdown-inner ul:last-child {
+  margin-bottom: 0;
+}
+
+.navbar__dropdown-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-warm-text);
+  padding: 0.5rem 0.75rem 0.25rem;
+}
+
+.navbar__links .navbar__dropdown-inner a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: 10px;
+  letter-spacing: 0;
+  transition: background var(--transition);
+}
+
+.navbar__links .navbar__dropdown-inner a::after {
+  display: none;
+}
+
+.navbar__links .navbar__dropdown-inner a:hover,
+.navbar__links .navbar__dropdown-inner a:focus-visible {
+  background: var(--color-bg-secondary);
+}
+
+.navbar__dropdown-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.navbar__dropdown-meta {
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 768px), (hover: none) {
+  .navbar__dropdown-menu {
+    display: none;
+  }
 }
 
 .lang-switch {
@@ -208,9 +303,10 @@ img {
     width: 70%;
     max-width: 300px;
     height: 100vh;
+    height: 100dvh;
     flex-direction: column;
     background: var(--color-bg-secondary);
-    padding: 5rem 2rem 2rem;
+    padding: calc(5rem + var(--safe-top)) 2rem calc(2rem + var(--safe-bottom));
     gap: 1.5rem;
     transition: right var(--transition);
     border-left: 1px solid var(--color-border);
@@ -230,7 +326,7 @@ img {
   .navbar__links .navbar__close-item {
     display: block;
     position: absolute;
-    top: 1.25rem;
+    top: calc(1.25rem + var(--safe-top));
     right: 1.25rem;
   }
 
@@ -279,7 +375,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 8rem 2rem 4rem;
+  padding: calc(8rem + var(--safe-top)) 2rem 4rem;
   position: relative;
   overflow: hidden;
 }
@@ -1148,7 +1244,7 @@ img {
 
 /* ====== PROJECT DETAIL ====== */
 .project-detail {
-  padding-top: 6rem;
+  padding-top: calc(6rem + var(--safe-top));
   min-height: 100vh;
 }
 
@@ -2092,7 +2188,7 @@ img {
   align-items: center;
   justify-content: center;
   z-index: 1000;
-  padding: 1rem;
+  padding: calc(1rem + var(--safe-top)) 1rem calc(1rem + var(--safe-bottom));
   backdrop-filter: blur(6px);
 }
 
@@ -2125,7 +2221,7 @@ img {
 
 .masonry-gallery__lightbox-close {
   position: fixed;
-  top: 1rem;
+  top: calc(1rem + var(--safe-top));
   right: 1rem;
   z-index: 1002;
   background: rgba(255, 255, 255, 0.15);
@@ -2208,7 +2304,7 @@ img {
   }
 
   .masonry-gallery__lightbox-close {
-    top: 0.75rem;
+    top: calc(0.75rem + var(--safe-top));
     right: 0.75rem;
   }
 }
