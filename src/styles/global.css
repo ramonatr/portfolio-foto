@@ -150,11 +150,17 @@ img {
   width: 100%;
 }
 
-/* iOS Safari only tints the status-bar area from an opaque fixed header */
+/* iOS Safari only tints the status-bar area from an opaque fixed header.
+   A transparent full-screen fixed layer on top (the noise texture) would be
+   picked instead, so it is dropped on touch devices. */
 @media (max-width: 768px), (hover: none) {
   .navbar {
     background: #f3f5ef;
     backdrop-filter: none;
+  }
+
+  body::after {
+    display: none;
   }
 }
 
