@@ -10,6 +10,59 @@ type ProjectText = Partial<Omit<Project, 'process' | 'keyFeatures'>> & {
 };
 
 export const projectsDe: Record<string, ProjectText> = {
+  'podcast-app': {
+    title: 'Podcast-App — Persönliches Hören',
+    category: 'UI Design · Praktikumsprojekt',
+    overview: 'Mein erstes Projekt im Praktikum bei COBE: eine fiktive mobile Podcast-App mit personalisiertem Entdeckungserlebnis. Ziel war es, den Designprozess einmal vollständig zu durchlaufen, von Research und Wireframes über Design Vision und Production bis zur Präsentation, während das Team meine Arbeitsweise kennenlernen konnte. Ich habe das Projekt eigenständig umgesetzt, mit regelmäßigem Feedback meiner Mentorin.',
+    role: 'UX/UI Designerin',
+    duration: '1 Monat',
+    team: '1 UX/UI Designerin',
+    client: 'Praktikumsprojekt, COBE GmbH',
+    challenge: 'Eine mobile Podcast-App mit personalisiertem Entdeckungserlebnis für 22- bis 35-Jährige gestalten, die gerne neue Podcasts entdecken, sich von der großen Auswahl aber überfordert fühlen.',
+    challengeDetails: [
+      'Vorgegebene Kernwerte: Personalisierung, Barrierefreiheit und Community',
+      'Ein Onboarding, das die Vorlieben der Nutzer:innen erfasst',
+      'Ein übersichtlicher Startbildschirm mit personalisierten Empfehlungen',
+      'Arbeiten in einer vorgegebenen Figma-Struktur: Research, Wireframes, Design Vision, Production und Presentation',
+    ],
+    researchInsights: [
+      'Apple Podcasts bietet Transkripte und visuelle Kategorie-Kacheln, aber keine Kommentare und eine überladene Bibliothek',
+      'Spotify hat Video-Vorschauen und Kommentare in Folgen, aber einen vollen Player, keinen Lautstärkeregler und keine Transkripte',
+      'Pocket Casts hat eine aufgeräumte Bibliothek und ein Onboarding mit Interessenauswahl, aber keine Kapitel, Transkripte oder Kommentare',
+      'Keine der Apps kombiniert Transkripte mit Kommentaren, eine Lücke, die Barrierefreiheit und Community gleichzeitig stärkt',
+    ],
+    process: [
+      { title: 'Wettbewerbsanalyse', description: 'Apple Podcasts, Spotify und Pocket Casts nach Funktion und Design analysieren.' },
+      { title: 'Personas, Vision & Mission', description: 'Drei Personas mit unterschiedlichen Hörsituationen und drei Leitgedanken: gemeinsam, einfach und persönlich hören.' },
+      { title: 'Informationsarchitektur & Wireframes', description: 'Alle Screens, Funktionen und die Navigation abbilden und die wichtigsten Flows als Wireframes ausarbeiten.' },
+      { title: 'Design Vision', description: 'Ein von der Natur inspiriertes Moodboard, erste Screens und ein Styleguide mit Styles, Variablen und Komponenten.' },
+      { title: 'Production', description: 'Das Design auf alle Screens übertragen und einen interaktiven Prototyp mit Animationen bauen.' },
+      { title: 'Präsentation', description: 'Prozess und Prototyp mit Figma Slides vor dem UX- und UI-Designteam vorstellen.' },
+    ],
+    solution: 'Eine Podcast-App rund um drei Leitgedanken: gemeinsam, einfach und persönlich hören. Der Player schließt die Lücke aus der Wettbewerbsanalyse, indem er Transkripte mit einer Kommentarsektion verbindet und so Barrierefreiheit und Community zusammenbringt.',
+    solutionDetails: [
+      'Typografie: Montserrat für Überschriften und Hind für Fließtext, eine Kombination aus Charakter und Lesbarkeit',
+      'Farben aus dem Moodboard: Navy als Primärfarbe, Korallrot als Akzent für interaktive Elemente und Kobaltblau für Podcast-Namen',
+      'Ein vollständiger Styleguide in Figma mit Styles, Variablen und Komponenten als Grundlage für alle finalen Screens',
+    ],
+    keyFeatures: [
+      { title: 'Personalisierter Startbildschirm', description: 'Zuletzt gehörte Folgen, Neuheiten passend zu den eigenen Interessen und Video-Vorschauen mit Card-Slide-Animation.' },
+      { title: 'Navigationsleiste mit zwei Modi', description: 'Wechselt zwischen Navigation und Mini-Player, so bleiben Wiedergabe und Navigation immer erreichbar.' },
+      { title: 'Player mit Transkript & Kommentaren', description: 'Lautstärke, Geschwindigkeit und Sleep-Timer, dazu Overlays für Transkript, Kapitel und Kommentare.' },
+      { title: 'Filterbare Bibliothek', description: 'Eine aufgeräumte Listenansicht mit Suche und Filter-Chips für Not started, In progress und Finished.' },
+    ],
+    results: [
+      'Positives Feedback vom UX- und UI-Designteam nach der internen Präsentation',
+      'Alle Vorgaben umgesetzt: die Kernwerte, der personalisierte Startbildschirm und die Kombination aus Transkript und Kommentaren',
+      'Die drei Leitgedanken finden sich im finalen Design wieder',
+    ],
+    learnings: [
+      'Sicheres Arbeiten mit Variablen, Komponenten, Styles und Auto-Layout in Figma',
+      'Informationsarchitektur und User Flows früh festzulegen gab dem Projekt ein tragfähiges Konzept, später musste ich kaum umplanen',
+      'Personas und Designentscheidungen beruhten auf Annahmen. In einem echten Projekt würde ich sie mit Usability-Tests überprüfen',
+      'In einer weiteren Iteration würde ich das Onboarding mit Interessenauswahl als eigenen Flow ausarbeiten',
+    ],
+  },
   SafetyFirst: {
     title: 'App — Safety First Shuttle',
     category: 'App- und Screendesign · Uni-Projekt',
@@ -97,7 +150,7 @@ export const projectsDe: Record<string, ProjectText> = {
 
   AutomotiveUX: {
     title: 'Automotive UX — Car Interface Design',
-    category: 'UI · Automotive',
+    category: 'UI Design · Automotive',
     overview: 'Ein Konzept für ein Fahrzeug-Interface mit dem Ziel, Fahrer:innen ein intuitives und optisch ansprechendes Nutzererlebnis zu bieten. Im Mittelpunkt stehen Sicherheit, einfache Bedienung und die nahtlose Einbindung wichtiger Infos und Bedienelemente bei möglichst wenig Ablenkung.',
     role: 'UI Designerin',
     duration: '1 Monat',

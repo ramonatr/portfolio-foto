@@ -1518,6 +1518,30 @@ img {
   font-style: italic;
 }
 
+/* Bullet lists: markers sit inside the text column instead of hanging out */
+.project-detail__section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.project-detail__section ul li {
+  position: relative;
+  padding-left: 1.25rem;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+}
+
+.project-detail__section ul li::before {
+  content: '';
+  position: absolute;
+  left: 0.3rem;
+  top: 0.72em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--color-warm);
+}
+
 /* Design Process Timeline */
 .project-detail__process {
   display: flex;
