@@ -569,41 +569,6 @@ export const projects: Record<'en' | 'de', Project[]> = {
 
 const smallProjectsEn: SmallProject[] = [
     {
-      id: 'fizzle-soda',
-      title: 'Fizzle Soda - Mini Branding Website',
-      category: 'Website · Personal',
-      thumbnail: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Fizzle/Mockup.jpg',
-      color: '#4F46E5',
-      year: '2026',
-      overview: 'Small branding concept for a fictional soda brand, experimenting with color, typography, and ui animations.',
-      description: 'The prototype is less about a finished website and more about quick ideas, mood, and visual exploration. The goal was to get out of my comfort zone and explore what Figma has to offer.',
-      tags: ['Prototype', 'Website', 'Personal'],
-      link: { url: 'https://www.figma.com/proto/2ENEhm8cKYyYEt6OJTiBHN/Fizzle?node-id=1-2&p=f&viewport=-57%2C-4%2C0.39&t=6dF3q0PYa8uh4XNy-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2&page-id=0%3A1', label: 'View in Figma' },
-      gallery: [
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Fizzle/Frame%201.jpg', caption: 'Landing Page' },
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Fizzle/Frame%202.jpg', caption: 'Soda Cans - Animated with fruits on hover' },
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Fizzle/Desktop%20-%202.jpg', caption: 'Typography and Color Scheme - Animated text carousel and colorcode on hover' },
-      ],
-      nextProject: 'ui-challenges',
-    }, 
-    {
-      id: 'ui-challenges',
-      title: 'UI Design Challenges',
-      category: 'Visual Design · Personal',
-      thumbnail: 'https://ik.imagekit.io/pspu4pme7/Portfolio/UI%20Challenges/Mockup%20Signup.jpg',
-      color: '#EC4899',
-      year: '2026',
-      overview: 'A collection of small UI design challenges that focus on visual design, typography, and layout. The goal is to improve my skills and explore new ideas in a short amount of time.',
-      description: 'These challenges are a way to practice and experiment with different design techniques, styles, and concepts. Each challenge is a small project that can be completed in a few hours or days, allowing for quick iteration and learning.',
-      tags: ['Design', 'Social', 'Concepts'],
-      link: { url: 'https://www.figma.com/proto/F6PAWUiqlYoRzasNbv1l8g/Challenges?page-id=0%3A1&node-id=58-32&viewport=-1146%2C-1095%2C1.61&t=KgTp8ngFeTskWHTj-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=58%3A32&show-proto-sidebar=1', label: 'View in Figma' },
-      gallery: [
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/UI%20Challenges/Signup.jpg', caption: 'Sign Up Page' },
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/UI%20Challenges/Checkout%20Variante%202.jpg', caption: 'Checkout Page' },
-      ],
-      nextProject: 'landing-page',
-    },
-    {
       id: 'landing-page',
       title: 'Landing Page Design',
       category: 'Web Design · Personal',
@@ -621,6 +586,41 @@ const smallProjectsEn: SmallProject[] = [
       ],
       nextProject: 'fizzle-soda',
     },
+    {
+      id: 'fizzle-soda',
+      title: 'Fizzle Soda - Mini Branding Website',
+      category: 'Website · Personal',
+      thumbnail: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Fizzle/Mockup.jpg',
+      color: '#4F46E5',
+      year: '2026',
+      overview: 'Small branding concept for a fictional soda brand, experimenting with color, typography, and ui animations.',
+      description: 'The prototype is less about a finished website and more about quick ideas, mood, and visual exploration. The goal was to get out of my comfort zone and explore what Figma has to offer.',
+      tags: ['Prototype', 'Website', 'Personal'],
+      link: { url: 'https://www.figma.com/proto/2ENEhm8cKYyYEt6OJTiBHN/Fizzle?node-id=1-2&p=f&viewport=-57%2C-4%2C0.39&t=6dF3q0PYa8uh4XNy-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2&page-id=0%3A1', label: 'View in Figma' },
+      gallery: [
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Fizzle/Frame%201.jpg', caption: 'Landing Page' },
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Fizzle/Frame%202.jpg', caption: 'Soda Cans - Animated with fruits on hover' },
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Fizzle/Desktop%20-%202.jpg', caption: 'Typography and Color Scheme - Animated text carousel and colorcode on hover' },
+      ],
+      nextProject: 'landing-page',
+    },
+    /* Hidden for now: UI Design Challenges
+      id: 'ui-challenges',
+      title: 'UI Design Challenges',
+      category: 'Visual Design · Personal',
+      thumbnail: 'https://ik.imagekit.io/pspu4pme7/Portfolio/UI%20Challenges/Mockup%20Signup.jpg',
+      color: '#EC4899',
+      year: '2026',
+      overview: 'A collection of small UI design challenges that focus on visual design, typography, and layout. The goal is to improve my skills and explore new ideas in a short amount of time.',
+      description: 'These challenges are a way to practice and experiment with different design techniques, styles, and concepts. Each challenge is a small project that can be completed in a few hours or days, allowing for quick iteration and learning.',
+      tags: ['Design', 'Social', 'Concepts'],
+      link: { url: 'https://www.figma.com/proto/F6PAWUiqlYoRzasNbv1l8g/Challenges?page-id=0%3A1&node-id=58-32&viewport=-1146%2C-1095%2C1.61&t=KgTp8ngFeTskWHTj-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=58%3A32&show-proto-sidebar=1', label: 'View in Figma' },
+      gallery: [
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/UI%20Challenges/Signup.jpg', caption: 'Sign Up Page' },
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/UI%20Challenges/Checkout%20Variante%202.jpg', caption: 'Checkout Page' },
+      ],
+      nextProject: 'landing-page',
+    }, */
 ];
 
 export const smallProjects: Record<'en' | 'de', SmallProject[]> = {
