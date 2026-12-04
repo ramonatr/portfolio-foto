@@ -45,6 +45,7 @@ export interface Translations {
     gallery: string;
     gallerySubtitle: string;
     photoGallery: string;
+    moreHighlights: string;
     nextProject: string;
     notFound: string;
   };
@@ -152,6 +153,7 @@ const en: Translations = {
     gallery: 'Gallery',
     gallerySubtitle: 'Visual highlights from the project',
     photoGallery: 'Photography Gallery',
+    moreHighlights: 'More Highlights',
     nextProject: 'Next Project',
     notFound: 'Project not found',
   },
@@ -259,6 +261,7 @@ const de: Translations = {
     gallery: 'Galerie',
     gallerySubtitle: 'Visuelle Highlights aus dem Projekt',
     photoGallery: 'Fotogalerie',
+    moreHighlights: 'Weitere Highlights',
     nextProject: 'Nächstes Projekt',
     notFound: 'Projekt nicht gefunden',
   },

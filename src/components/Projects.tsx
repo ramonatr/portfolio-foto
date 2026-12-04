@@ -2,12 +2,8 @@ import { Link } from 'react-router-dom';
 import { useLanguage } from '../i18n/LanguageContext';
 import { useInView } from '../hooks/useInView';
 import { projects } from '../data/projects';
+import { firstSentence } from '../utils/text';
 
-// First sentence of the overview as a short teaser
-const teaser = (text: string) => {
-  const match = text.match(/^.*?[.!?](\s|$)/);
-  return (match ? match[0] : text).trim();
-};
 
 export default function Projects() {
   const { language, t } = useLanguage();
@@ -44,7 +40,7 @@ export default function Projects() {
                 <div className="project-card__info">
                   <p className="project-card__category">{project.category} · {project.year}</p>
                   <h3 className="project-card__title">{project.title}</h3>
-                  <p className="project-card__overview">{project.teaser ?? teaser(project.overview)}</p>
+                  <p className="project-card__overview">{project.teaser ?? firstSentence(project.overview)}</p>
                   {meta && <p className="project-card__meta">{meta}</p>}
                   <span className="project-card__link">
                     {t.projects.viewProject} <span aria-hidden="true">→</span>

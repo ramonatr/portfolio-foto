@@ -35,7 +35,7 @@ export interface Project {
   process?: ProcessStep[];
   solution?: string;
   solutionDetails?: string[];
-  keyFeatures?: { title: string; description: string }[];
+  keyFeatures?: { title: string; description: string; image?: string }[];
   results?: string[];
   testimonial?: {
     quote: string;
@@ -110,10 +110,10 @@ const projectsEn: Project[] = [
         'A complete style guide in Figma with styles, variables and components as the base for all final screens',
       ],
       keyFeatures: [
-        { title: 'Personalized Home Screen', description: 'Recently played episodes, new releases based on your interests and video previews with a card-slide animation.' },
-        { title: 'Two-Mode Navigation Bar', description: 'Switches between navigation and a mini player, so playback and navigation are always within reach.' },
-        { title: 'Player with Transcript & Comments', description: 'Volume, speed and sleep timer, plus overlays for transcript, chapters and a comment section.' },
-        { title: 'Filterable Library', description: 'A clean list view with search and filter chips for Not started, In progress and Finished.' },
+        { title: 'Personalized Home Screen', description: 'Recently played episodes, new releases based on your interests and video previews with a card-slide animation.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Home.png' },
+        { title: 'Two-Mode Navigation Bar', description: 'Switches between navigation and a mini player, so playback and navigation are always within reach.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Podcast%20-%20Screen.png' },
+        { title: 'Player with Transcript & Comments', description: 'Volume, speed and sleep timer, plus overlays for transcript, chapters and a comment section.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Player%20-%20Chapter.png' },
+        { title: 'Filterable Library', description: 'A clean list view with search and filter chips for Not started, In progress and Finished.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Library.png' },
       ],
       results: [
         'Positive feedback from the UX and UI design team after the internal presentation',
@@ -127,14 +127,14 @@ const projectsEn: Project[] = [
         'In a next iteration, I would design the onboarding with interest selection as its own flow',
       ],
       gallery: [
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Home.jpg', caption: 'Home — Personalized Recommendations' },
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Library.jpg', caption: 'Library — List View with Filters' },
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Search.jpg', caption: 'Search — Category Tiles' },
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Podcast%20-%20Screen.jpg', caption: 'Podcast Detail View' },
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Player.jpg', caption: 'Player' },
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Player%20-%20Chapter.jpg', caption: 'Player — Transcript & Chapters' },
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Player%20-%20Comment.jpg', caption: 'Player — Comments' },
-        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Profile.jpg', caption: 'Profile' },
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Home.png', caption: 'Home — Personalized Recommendations' },
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Library.png', caption: 'Library — List View with Filters' },
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Search.png', caption: 'Search — Category Tiles' },
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Podcast%20-%20Screen.png', caption: 'Podcast Detail View' },
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Player.png', caption: 'Player' },
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Player%20-%20Chapter.png', caption: 'Player — Transcript & Chapters' },
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Player%20-%20Comment.png', caption: 'Player — Comments' },
+        { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Profile.png', caption: 'Profile' },
       ],
       nextProject: 'SafetyFirst',
     },
@@ -188,9 +188,9 @@ const projectsEn: Project[] = [
         
       ],
       keyFeatures: [
-        { title: 'Shuttle Information Screen', description: 'Route, weather, time and next stop all in one place.' },
-        { title: 'On-Seat Screen', description: 'Seat log-in, SOS button, next stop and other relevant information.' },
-        { title: 'App', description: 'Booking and seat reservation functionality.' },
+        { title: 'Shuttle Information Screen', description: 'Route, weather, time and next stop all in one place.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Safety%20First/Big%20Screen%202.jpg' },
+        { title: 'On-Seat Screen', description: 'Seat log-in, SOS button, next stop and other relevant information.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Safety%20First/Small%20Screen%203.jpg' },
+        { title: 'App', description: 'Booking and seat reservation functionality.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Safety%20First/iPhone%2016%20-%201.jpg' },
         
       ],
       /*results: [
@@ -267,9 +267,9 @@ const projectsEn: Project[] = [
         'Thoughtful organization: Images grouped by theme with contextual descriptions',
       ],
       keyFeatures: [
-        { title: 'Shutterspeed Collection', description: 'Capturing light and movement with the help of long and short exposures to freeze moments in time and convey motion.' },
-        { title: 'Street Photography', description: 'Snapshots of everyday life that document culture and life in urban settings.' },
-        { title: 'Final Project: Paint with the Camera', description: 'A comprehensive project that combines various photographic techniques to create a unique visual narrative.' },
+        { title: 'Shutterspeed Collection', description: 'Capturing light and movement with the help of long and short exposures to freeze moments in time and convey motion.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Photos/New%20Shutter/IMG_5078.jpg' },
+        { title: 'Street Photography', description: 'Snapshots of everyday life that document culture and life in urban settings.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Photos/Street/Ramona_Treittinger_P3_IMG_A04.jpg' },
+        { title: 'Final Project: Paint with the Camera', description: 'A comprehensive project that combines various photographic techniques to create a unique visual narrative.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Photos/Final/ShutterDrag_RamonaTreittinger_06.jpg' },
         
       ],
       /*results: [
@@ -373,10 +373,10 @@ const projectsEn: Project[] = [
         
       ],
       keyFeatures: [
-        { title: 'Side Bar', description: 'Easy to use while driving, highlights where you are and what you can do.' },
-        { title: 'Navigation Widgets', description: 'Adjustable and easy to hide on a tap when you need to focus on the road.' },
-        { title: 'Car Stats', description: 'Learn about your vehicle\'s performance and status at a glance.' },
-        { title: 'Music', description: 'Scrollable playlists, recents and recommendations.' },
+        { title: 'Side Bar', description: 'Easy to use while driving, highlights where you are and what you can do.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Automotive/Telefon%205.jpg' },
+        { title: 'Navigation Widgets', description: 'Adjustable and easy to hide on a tap when you need to focus on the road.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Automotive/Navigation%204.jpg' },
+        { title: 'Car Stats', description: 'Learn about your vehicle\'s performance and status at a glance.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Automotive/HomeScreen%203.jpg' },
+        { title: 'Music', description: 'Scrollable playlists, recents and recommendations.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Automotive/Musik%203.jpg' },
       ],
       results: [
         'A customizable home screen that shows the car\'s performance and status at a glance',
@@ -444,10 +444,10 @@ const projectsEn: Project[] = [
       ],
       solution: 'An app that acts like a comfort room and a safe space for people that struggle with anxiety and panic attacks. The app encourages self-care practices and promotes mental wellness through interactive elements such as a breathing screen, a journal and a plant that grows when you drink water.',
       keyFeatures: [
-        { title: 'Interactive Main Room', description: 'A central space where users can access all self-care features.' },
-        { title: 'Watering Plants', description: 'Encourages users to take care of their virtual plants as a form of self-care.' },
-        { title: 'Journaling', description: 'Allows users to express their thoughts and feelings in a safe space.' },
-        { title: 'Breathing Screen', description: 'Guides users through breathing exercises to help manage anxiety.' },
+        { title: 'Interactive Main Room', description: 'A central space where users can access all self-care features.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/MindNest/Home.jpg' },
+        { title: 'Watering Plants', description: 'Encourages users to take care of their virtual plants as a form of self-care.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/MindNest/Plant%202.jpg' },
+        { title: 'Journaling', description: 'Allows users to express their thoughts and feelings in a safe space.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/MindNest/Journal%20Opened%2022.jpg' },
+        { title: 'Breathing Screen', description: 'Guides users through breathing exercises to help manage anxiety.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/MindNest/Breathing%201.png' },
       ],
       /*results: [
         '-',
@@ -531,9 +531,9 @@ const projectsEn: Project[] = [
         'A design that invites users to explore and discover more about Colombia',
       ],
       keyFeatures: [
-        { title: 'Map of Colombia', description: 'Showcase of the most important places in the country.' },
-        { title: 'Plane throughout', description: 'A plane leading the user through the website.' },
-        { title: 'Hovering Effects', description: 'Interactive elements that respond to user hover actions.' },
+        { title: 'Map of Colombia', description: 'Showcase of the most important places in the country.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Colombia/Startseite%20bogota%20copy.jpg' },
+        { title: 'Plane throughout', description: 'A plane leading the user through the website.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Colombia/Startseite%20bogota.jpg' },
+        { title: 'Hovering Effects', description: 'Interactive elements that respond to user hover actions.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Colombia/Screenshot%202026-04-21%20at%2014.40.47.png' },
         
       ],
       results: [

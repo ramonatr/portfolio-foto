@@ -44,7 +44,7 @@ export default function SmallProjectPage() {
       <div className="project-detail__body">
         <div className={`project-detail__hero-img fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.1s' }}>
           {project.thumbnail ? (
-            <img src={project.thumbnail} alt={project.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+            <img src={project.thumbnail} alt={project.title} />
           ) : (
             <span>{project.title.split('—')[0].trim()}</span>
           )}
@@ -52,12 +52,8 @@ export default function SmallProjectPage() {
 
         <div className={`project-detail__meta fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.2s' }}>
           <div className="project-detail__meta-item">
-            <h4>{t.smallProjects.overview}</h4>
-            <p>{project.description || project.overview}</p>
-          </div>
-          <div className="project-detail__meta-item">
             <h4>{t.smallProjects.tags}</h4>
-            <p>{project.tags?.join(' · ') || '—'}</p>
+            <p>{project.tags?.join(', ') || '—'}</p>
           </div>
           {project.link && (
             <div className="project-detail__meta-item">
@@ -71,20 +67,36 @@ export default function SmallProjectPage() {
           )}
         </div>
 
+        {project.description && (
+          <div className={`project-detail__section project-detail__rail fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.25s' }}>
+            <h3>{t.smallProjects.overview}</h3>
+            <div className="project-detail__rail-body">
+              <p className="project-detail__lead">{project.description}</p>
+            </div>
+          </div>
+        )}
+
         {project.gallery && project.gallery.length > 0 && (
           <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.3s' }}>
-            <h3>{t.projects.gallery}</h3>
+            <h3 className="project-detail__gallery-head">{t.projects.gallery}</h3>
             <MasonryGallery images={project.gallery.map((img) => ({ ...img, category: 'Gallery' }))} categories={['Gallery']} />
           </div>
         )}
       </div>
-      
+
       {nextProject && (
-        <div className={`project-detail__next fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ padding: '3rem 2rem', textAlign: 'center', borderTop: '1px solid var(--color-border)', transitionDelay: '0.6s' }}>
-        <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1rem' }}>{t.projects.nextProject}</p>
-        <Link to={`/small-project/${nextProject.id}`} style={{ display: 'inline-block', color: 'var(--color-accent)', fontSize: '1.25rem', fontWeight: '600' }}>
-          {nextProject.title} →
-        </Link>
+        <div className={`project-detail__next fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.4s' }}>
+          <Link to={`/small-project/${nextProject.id}`} className="project-detail__next-card">
+            <div className="project-detail__next-img">
+              <img src={nextProject.thumbnail} alt="" loading="lazy" decoding="async" />
+            </div>
+            <div className="project-detail__next-info">
+              <p className="project-detail__next-label">{t.projects.nextProject}</p>
+              <p className="project-detail__next-category">{nextProject.category}</p>
+              <h3 className="project-detail__next-title">{nextProject.title}</h3>
+              <span className="project-detail__next-link">{t.smallProjects.viewProject} <span aria-hidden="true">→</span></span>
+            </div>
+          </Link>
         </div>
       )}
 
