@@ -1664,37 +1664,8 @@ img {
 /* Results Grid */
 
 /* Testimonial */
-.project-detail__testimonial {
-  margin: 4rem 0;
-  padding: 3rem;
-  background: linear-gradient(135deg, rgba(73, 95, 65, 0.1), rgba(125, 144, 112, 0.06));
-  border: 1px solid rgba(73, 95, 65, 0.3);
-  border-radius: 20px;
-  text-align: center;
-  position: relative;
-}
 
-.project-detail__testimonial::before {
-  content: '"';
-  position: absolute;
-  top: -0.5rem;
-  left: 2rem;
-  font-size: 6rem;
-  font-family: var(--font-heading);
-  color: rgba(125, 144, 112, 0.2);
-  line-height: 1;
-}
 
-.project-detail__testimonial blockquote {
-  font-size: 1.15rem;
-  line-height: 1.8;
-  color: var(--color-text);
-  font-style: italic;
-  margin: 0 0 1.5rem;
-  max-width: 700px;
-  margin-left: auto;
-  margin-right: auto;
-}
 
 /* Learnings */
 
@@ -1715,9 +1686,6 @@ img {
     grid-template-columns: 1fr 1fr;
   }
 
-  .project-detail__testimonial {
-    padding: 2rem 1.5rem;
-  }
 }
 
 @media (max-width: 480px) {
@@ -2529,5 +2497,34 @@ body::after {
 
   .project-detail__process {
     gap: 2.25rem;
+  }
+}
+
+/* Respect "reduce motion": no fades, zooms, slides or smooth scrolling */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+
+  .fade-in {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  img {
+    transform: none !important;
+  }
+
+  .cursor-glow {
+    display: none !important;
   }
 }

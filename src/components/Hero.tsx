@@ -1,5 +1,6 @@
 import { useLanguage } from '../i18n/LanguageContext';
 import { useEffect, useState } from 'react';
+import { scrollBehavior } from '../utils/text';
 
 const GREETINGS = [
   { text: 'Hello', lang: 'EN' },
@@ -90,7 +91,7 @@ export default function Hero() {
           <div className="hero__buttons">
             <a href="#projects" className="hero__cta" onClick={(e) => {
               e.preventDefault();
-              document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' });
+              document.getElementById('projects')?.scrollIntoView({ behavior: scrollBehavior() });
             }}>
               <span>{t.hero.cta}</span>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

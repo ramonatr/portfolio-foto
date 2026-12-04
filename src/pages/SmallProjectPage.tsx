@@ -5,6 +5,8 @@ import Footer from '../components/Footer';
 import MasonryGallery from '../components/MasonryGallery';
 import { useEffect } from 'react';
 import { useInView } from '../hooks/useInView';
+import { usePageMeta } from '../hooks/usePageMeta';
+import { ikTransform, ikSrcSet } from '../utils/text';
 
 export default function SmallProjectPage() {
   const { id } = useParams<{ id: string }>();
@@ -14,6 +16,7 @@ export default function SmallProjectPage() {
   const nextProject = project?.nextProject
     ? smallProjects[language].find((item) => item.id === project.nextProject)
     : null;
+  usePageMeta(project?.title, project?.overview);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -44,7 +47,13 @@ export default function SmallProjectPage() {
       <div className="project-detail__body">
         <div className={`project-detail__hero-img fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.1s' }}>
           {project.thumbnail ? (
-            <img src={project.thumbnail} alt={project.title} />
+            <img
+              src={ikTransform(project.thumbnail, 'w-1400,q-80')}
+              srcSet={ikSrcSet(project.thumbnail, [800, 1400, 2000])}
+              sizes="(max-width: 1240px) 100vw, 1200px"
+              alt={project.title}
+              fetchPriority="high"
+            />
           ) : (
             <span>{project.title.split('—')[0].trim()}</span>
           )}
@@ -88,7 +97,7 @@ export default function SmallProjectPage() {
         <div className={`project-detail__next fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.4s' }}>
           <Link to={`/small-project/${nextProject.id}`} className="project-detail__next-card">
             <div className="project-detail__next-img">
-              <img src={nextProject.thumbnail} alt="" loading="lazy" decoding="async" />
+              <img src={ikTransform(nextProject.thumbnail, 'w-600,q-80')} alt="" loading="lazy" decoding="async" />
             </div>
             <div className="project-detail__next-info">
               <p className="project-detail__next-label">{t.projects.nextProject}</p>

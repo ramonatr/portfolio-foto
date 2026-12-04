@@ -4,8 +4,9 @@ import { projects } from '../data/projects';
 import Footer from '../components/Footer';
 import MasonryGallery from '../components/MasonryGallery';
 import { useEffect, useState } from 'react';
-import { firstSentence, ikTransform, baseUrl } from '../utils/text';
+import { firstSentence, ikTransform, ikSrcSet, baseUrl } from '../utils/text';
 import { useInView } from '../hooks/useInView';
+import { usePageMeta } from '../hooks/usePageMeta';
 
 export default function ProjectPage() {
   const { id } = useParams<{ id: string }>();
@@ -15,6 +16,7 @@ export default function ProjectPage() {
   const nextProject = project?.nextProject
     ? projects[language].find((p) => p.id === project.nextProject)
     : null;
+  usePageMeta(project?.title, project ? project.teaser ?? firstSentence(project.overview) : undefined);
 
   // Which feature screens are landscape (they get a wider row)
   const [wideFeatures, setWideFeatures] = useState<Record<number, boolean>>({});
@@ -57,7 +59,13 @@ export default function ProjectPage() {
         {/* Hero Image */}
         <div className={`project-detail__hero-img fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.1s' }}>
           {project.thumbnail ? (
-            <img src={project.thumbnail} alt={project.title} />
+            <img
+              src={ikTransform(project.thumbnail, 'w-1400,q-80')}
+              srcSet={ikSrcSet(project.thumbnail, [800, 1400, 2000])}
+              sizes="(max-width: 1240px) 100vw, 1200px"
+              alt={project.title}
+              fetchPriority="high"
+            />
           ) : (
             <span>{project.title.split('—')[0].trim()}</span>
           )}
@@ -251,19 +259,6 @@ export default function ProjectPage() {
           </div>
         )}
 
-        {/* Testimonial Section */}
-        {project.testimonial && (
-          <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.5s' }}>
-            <div className="project-detail__testimonial" style={{ padding: '2rem', borderRadius: '12px' }}>
-              <blockquote style={{ fontStyle: 'italic', marginBottom: '1rem', fontSize: '1.1rem' }}>&quot;{project.testimonial.quote}&quot;</blockquote>
-              <div>
-                <strong>{project.testimonial.author}</strong>
-                <p style={{ color: 'var(--color-text-secondary)', fontSize: '0.9rem' }}>{project.testimonial.role}</p>
-              </div>
-            </div>
-          </div>
-        )}
-
         {/* Gallery Section (Fotografie: mit Kategorien) */}
         {project.galleryWithCategories && (
           <div className={`project-detail__section fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.6s' }}>
@@ -293,7 +288,7 @@ export default function ProjectPage() {
         <div className={`project-detail__next fade-in${isVisible ? ' fade-in--visible' : ''}`} style={{ transitionDelay: '0.6s' }}>
           <Link to={`/project/${nextProject.id}`} className="project-detail__next-card">
             <div className="project-detail__next-img">
-              <img src={nextProject.thumbnail} alt="" loading="lazy" decoding="async" />
+              <img src={ikTransform(nextProject.thumbnail, 'w-600,q-80')} alt="" loading="lazy" decoding="async" />
             </div>
             <div className="project-detail__next-info">
               <p className="project-detail__next-label">{t.projects.nextProject}</p>

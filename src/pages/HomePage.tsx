@@ -6,8 +6,10 @@ import Projects from '../components/Projects';
 import SmallProjects from '../components/SmallProjects';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
+import { usePageMeta } from '../hooks/usePageMeta';
 
 export default function HomePage() {
+  usePageMeta();
   return (
     <>
       <Hero />

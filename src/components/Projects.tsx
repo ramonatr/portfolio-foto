@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { useLanguage } from '../i18n/LanguageContext';
 import { useInView } from '../hooks/useInView';
 import { projects } from '../data/projects';
-import { firstSentence } from '../utils/text';
+import { firstSentence, ikTransform, ikSrcSet } from '../utils/text';
 
 
 export default function Projects() {
@@ -27,7 +27,15 @@ export default function Projects() {
               >
                 <div className="project-card__thumbnail">
                   {project.thumbnail ? (
-                    <img src={project.thumbnail} alt={project.title} className="project-card__thumbnail-img" />
+                    <img
+                    src={ikTransform(project.thumbnail, 'w-1000,q-80')}
+                    srcSet={ikSrcSet(project.thumbnail, [600, 1000, 1400])}
+                    sizes="(max-width: 768px) 100vw, 600px"
+                    alt={project.title}
+                    className="project-card__thumbnail-img"
+                    loading="lazy"
+                    decoding="async"
+                  />
                   ) : (
                     <div
                       className="project-card__thumbnail-inner"

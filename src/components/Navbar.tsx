@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useLanguage } from '../i18n/LanguageContext';
 import { projects, smallProjects } from '../data/projects';
+import { scrollBehavior } from '../utils/text';
 
 export default function Navbar() {
   const { t, language, setLanguage } = useLanguage();
@@ -24,12 +25,12 @@ export default function Navbar() {
       // Warte kurz, bis die neue Seite gerendert ist, dann scrolle
       setTimeout(() => {
         const el = document.getElementById(id);
-        el?.scrollIntoView({ behavior: 'smooth' });
+        el?.scrollIntoView({ behavior: scrollBehavior() });
       }, 100);
       return;
     }
     const el = document.getElementById(id);
-    el?.scrollIntoView({ behavior: 'smooth' });
+    el?.scrollIntoView({ behavior: scrollBehavior() });
   };
 
   return (

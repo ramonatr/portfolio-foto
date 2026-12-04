@@ -37,11 +37,6 @@ export interface Project {
   solutionDetails?: string[];
   keyFeatures?: { title: string; description: string; image?: string }[];
   results?: string[];
-  testimonial?: {
-    quote: string;
-    author: string;
-    role: string;
-  };
   learnings?: string[];
   gallery?: { src: string; caption: string }[];
   galleryWithCategories?: {
@@ -199,11 +194,6 @@ const projectsEn: Project[] = [
         '-',
         
       ],*/
-      /*testimonial: {
-        quote: 'Ramona didn\'t just design an app — they designed a learning experience. The gamification feels natural, not gimmicky, and the micro-learning approach has genuinely changed how I study.',
-        author: 'Dr. Thomas Hoffmann',
-        role: 'Dean of Digital Learning, TechAcademy',
-      },*/
       /*learnings: [
         '-',
         '-',
@@ -279,11 +269,6 @@ const projectsEn: Project[] = [
         'Created shareable portfolio suitable for exhibitions or freelance opportunities',
         'Received positive feedback from instructors and peers',
       ],*/
-      /*testimonial: {
-        quote: 'The growth from first shoot to final portfolio was remarkable. The technical skills are evident, but what impressed me most was the development of Ramona\'s artistic voice and creative vision.',
-        author: 'Photography Instructor',
-        role: 'Technische Hochschule Ingolstadt Department of Digital Media',
-      },*/
       /*      learnings: [
         'Vision and consistency matter more than equipment — develop your unique perspective',
         'Post-processing is not cheating; it\'s part of the artistic expression and storytelling',
@@ -457,11 +442,6 @@ const projectsEn: Project[] = [
         '-',
         '-',
       ],*/
-      /*testimonial: {
-        quote: 'The redesign paid for itself within 6 weeks. Ramona\'s data-driven approach meant we weren\'t guessing — every design decision was backed by evidence.',
-        author: 'Elena Richter',
-        role: 'Head of E-Commerce, ShopScape',
-      },*/
       /*learnings: [
         '-',
         '-',
@@ -540,11 +520,6 @@ const projectsEn: Project[] = [
         'A one-page website with seven themed sections: Bogotá, arts & handcrafts, nature & landscapes, historical places, traditions & festivals, music & dance, and food',
         'Each section pairs short texts with images, so visitors can explore Colombian culture at their own pace',
       ],
-      /*testimonial: {
-        quote: 'Ramona didn\'t just design an app — they designed a learning experience. The gamification feels natural, not gimmicky, and the micro-learning approach has genuinely changed how I study.',
-        author: 'Dr. Thomas Hoffmann',
-        role: 'Dean of Digital Learning, TechAcademy',
-      },*/
       /*learnings: [
         '-',
         '-',
