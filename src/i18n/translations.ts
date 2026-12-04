@@ -20,7 +20,7 @@ export interface Translations {
   };
   skills: {
     sectionTitle: string;
-    items: { title: string; description: string; icon: string }[];
+    items: { title: string; description: string; icon: string; tags: string[] }[];
   };
   projects: {
     sectionTitle: string;
@@ -98,16 +98,19 @@ const en: Translations = {
         title: 'UI Design',
         description: 'Clean layouts, clear visual hierarchy and solid typography. I build interfaces and design systems that stay consistent across a whole product.',
         icon: '🎨',
+        tags: ['Figma', 'Design Systems', 'Visual Hierarchy', 'Typography'],
       },
       {
         title: 'Prototyping & Interaction Design',
         description: 'I love the small moments, the animations and interactions that make an interface feel good to use. In Figma, I take ideas from rough wireframes to clickable prototypes.',
         icon: '✨',
+        tags: ['Wireframes', 'User Flows', 'Micro-interactions', 'Clickable Prototypes'],
       },
       {
         title: 'UX Research',
         description: 'I start by listening. Interviews, surveys and usability tests help me understand what people actually need, and personas and journey maps turn those insights into a clear direction.',
         icon: '🔍',
+        tags: ['Interviews', 'Surveys', 'Usability Testing', 'Personas', 'Journey Maps'],
       },
       /*{
         title: 'Prototyping',
@@ -202,16 +205,19 @@ const de: Translations = {
         title: 'UI Design',
         description: 'Klare Layouts, eine saubere visuelle Hierarchie und gute Typografie. Ich gestalte Interfaces und Designsysteme, die über ein ganzes Produkt hinweg stimmig bleiben.',
         icon: '🎨',
+        tags: ['Figma', 'Designsysteme', 'Visuelle Hierarchie', 'Typografie'],
       },
       {
         title: 'Prototyping & Interaction Design',
         description: 'Ich liebe die kleinen Momente: Animationen und Interaktionen, durch die sich ein Interface gut anfühlt. In Figma bringe ich Ideen vom groben Wireframe bis zum klickbaren Prototyp.',
         icon: '✨',
+        tags: ['Wireframes', 'User Flows', 'Mikrointeraktionen', 'Klickbare Prototypen'],
       },
       {
         title: 'UX Research',
         description: 'Am Anfang steht das Zuhören. Interviews, Umfragen und Usability-Tests zeigen mir, was Menschen wirklich brauchen, und Personas und Journey Maps machen daraus eine klare Richtung.',
         icon: '🔍',
+        tags: ['Interviews', 'Umfragen', 'Usability-Tests', 'Personas', 'Journey Maps'],
       },
       /*{
         title: 'Prototyping',
