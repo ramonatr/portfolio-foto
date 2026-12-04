@@ -1200,13 +1200,6 @@ img {
   overflow: hidden;
 }
 
-.project-card__thumbnail::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, transparent 60%, var(--color-bg-card) 100%);
-}
-
 .project-card__thumbnail-img {
   width: 100%;
   height: 100%;
@@ -1299,6 +1292,113 @@ img {
 .project-card:hover .project-card__link {
   gap: 0.85rem;
   text-shadow: 0 0 20px rgba(125, 144, 112, 0.6);
+}
+
+/* ---- Featured projects: calmer cards, lead project, meta line ---- */
+.projects__grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-card:hover {
+  transform: none;
+  background: var(--color-bg-card);
+  box-shadow: none;
+}
+
+.project-card::after {
+  display: none;
+}
+
+.project-card:hover .project-card__info {
+  transform: none;
+}
+
+.project-card__thumbnail-img {
+  transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-card:hover .project-card__thumbnail-img {
+  transform: scale(1.04);
+}
+
+.project-card__title {
+  transition: color var(--transition);
+}
+
+.project-card:hover .project-card__title {
+  color: var(--color-warm-text);
+}
+
+.project-card__overview {
+  margin-bottom: 0.75rem;
+}
+
+.project-card__meta {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  margin-bottom: 1.25rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.project-card__link span {
+  display: inline-block;
+  transition: transform var(--transition);
+}
+
+.project-card:hover .project-card__link {
+  color: var(--color-warm-text);
+  text-shadow: none;
+}
+
+.project-card:hover .project-card__link span {
+  transform: translateX(4px);
+}
+
+/* Lead project: full width, image left and text right */
+.project-card--lead {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+}
+
+.project-card--lead .project-card__thumbnail {
+  height: 100%;
+  min-height: 380px;
+}
+
+.project-card--lead .project-card__info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2.5rem;
+}
+
+.project-card--lead .project-card__title {
+  font-size: 1.75rem;
+}
+
+@media (max-width: 900px) {
+  .projects__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-card--lead {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-card--lead .project-card__thumbnail {
+    min-height: 0;
+    height: 260px;
+  }
+
+  .project-card--lead .project-card__info {
+    padding: 1.75rem;
+  }
+
+  .project-card--lead .project-card__title {
+    font-size: 1.35rem;
+  }
 }
 
 /* ====== SMALL PROJECTS ====== */

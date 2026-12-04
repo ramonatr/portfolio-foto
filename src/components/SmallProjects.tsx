@@ -3,6 +3,7 @@ import { useLanguage } from '../i18n/LanguageContext';
 import { useInView } from '../hooks/useInView';
 import { smallProjects } from '../data/projects';
 
+// Same card styling as the featured projects (project-card classes)
 export default function SmallProjects() {
   const { language, t } = useLanguage();
   const [ref, isVisible] = useInView<HTMLElement>();
@@ -18,34 +19,33 @@ export default function SmallProjects() {
         <h2 className="section__title">{t.smallProjects.sectionTitle}</h2>
         <p className="section__subtitle">{t.smallProjects.sectionSubtitle}</p>
 
-        <div className="small-projects__grid">
+        <div className="projects__grid">
           {smallProjectList.map((project, i) => (
             <Link
               key={project.id}
               to={`/small-project/${project.id}`}
-              className={`small-project-card${isVisible ? ' small-project-card--visible' : ''}`}
+              className={`project-card${isVisible ? ' project-card--visible' : ''}`}
               style={{ transitionDelay: `${i * 0.1}s` }}
             >
-              <div className="small-project-card__glow" />
-              <div className="small-project-card__thumb">
+              <div className="project-card__thumbnail">
                 {project.thumbnail ? (
-                  <img src={project.thumbnail} alt={project.title} className="small-project-card__thumb-img" />
+                  <img src={project.thumbnail} alt={project.title} className="project-card__thumbnail-img" />
                 ) : (
                   <div
-                    className="small-project-card__thumb-placeholder"
+                    className="project-card__thumbnail-inner"
                     style={{ color: `${project.color}33`, background: `linear-gradient(135deg, ${project.color}15, ${project.color}30)` }}
                   >
                     {project.title.split('—')[0].trim()}
                   </div>
                 )}
-                <span className="small-project-card__year">{project.year}</span>
               </div>
-
-              <div className="small-project-card__info">
-                <p className="small-project-card__category">{project.category}</p>
-                <h3 className="small-project-card__title">{project.title}</h3>
-                <p className="small-project-card__overview">{project.overview}</p>
-                <span className="small-project-card__link">{t.smallProjects.viewProject} →</span>
+              <div className="project-card__info">
+                <p className="project-card__category">{project.category} · {project.year}</p>
+                <h3 className="project-card__title">{project.title}</h3>
+                <p className="project-card__overview">{project.overview}</p>
+                <span className="project-card__link">
+                  {t.smallProjects.viewProject} <span aria-hidden="true">→</span>
+                </span>
               </div>
             </Link>
           ))}

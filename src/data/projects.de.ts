@@ -238,6 +238,8 @@ export const projectsDe: Record<string, ProjectText> = {
   colombia: {
     title: 'Website — Über Kolumbien',
     category: 'Webseite · Uni-Projekt',
+    role: 'UI Designerin',
+    teaser: 'Ein digitaler Reiseführer für Kolumbien, der ein Semester Recherche zu Orten, Kultur und Traditionen in eine Website übersetzt.',
     overview: 'Das ganze Semester drehte sich um Kolumbien. Die Aufgabe war, eine Website über alles zu gestalten, was wir in der Recherche herausgefunden hatten. Die Website ist ein ansprechender digitaler Reiseführer, der die besonderen Sehenswürdigkeiten, das kulturelle Erbe und Reisetipps für Besucher:innen zeigt.',
     duration: '1 Monat',
     team: '1 UI Designerin',

@@ -21,6 +21,8 @@ export interface Project {
   color: string;
   year: string;
   overview: string;
+  /** Short one-sentence teaser for the home page card (falls back to the first sentence of overview) */
+  teaser?: string;
   role?: string;
   duration: string;
   team: string;
@@ -492,8 +494,9 @@ const projectsEn: Project[] = [
       thumbnail: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Colombia/Free%20MacBook%20Air%2015_%20mockup%20on%20dark%20textured%20rocks%20(Mockuuups%20Studio).jpg',
       color: '#FFB347',
       year: '2024',
+      teaser: 'A digital travel guide to Colombia that turns a semester of research into a website about its places, culture and traditions.',
       overview: 'The whole theme of the semester was all about Colombia. The task here was to create a website about all the things we found in research. The website serves as an engaging digital guide that highlights the country\'s unique attractions, cultural heritage, and travel tips for visitors.',
-      /*role: 'UI Designer',*/
+      role: 'UI Designer',
       duration: '1 month',
       team: '1 UI Designer',
       client: 'University project, THI',
