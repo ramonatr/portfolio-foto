@@ -29,7 +29,7 @@ const duration = (seconds: number) => ({ animationDuration: `${seconds}s` });
 export default function TrustBanner() {
   const { language } = useLanguage();
   const softwareLabel = language === 'de' ? 'Software, mit der ich arbeite' : 'Overview of software I know';
-  const languageLabel = language === 'de' ? 'Programmiersprachen, die ich kenne' : 'Overview of programming languages I know';
+  const languageLabel = language === 'de' ? 'Programmiersprachen, die ich gelernt habe' : 'Overview of programming languages I learned';
 
   const softwareItems = [...SOFTWARE, ...SOFTWARE, ...SOFTWARE];
   const languageItems = [...LANGUAGES, ...LANGUAGES, ...LANGUAGES];
