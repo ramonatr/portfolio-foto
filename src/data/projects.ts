@@ -106,8 +106,8 @@ const projectsEn: Project[] = [
       ],
       keyFeatures: [
         { title: 'Personalized Home Screen', description: 'Recently played episodes, new releases based on your interests and video previews with a card-slide animation.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Home.png' },
-        { title: 'Two-Mode Navigation Bar', description: 'Switches between navigation and a mini player, so playback and navigation are always within reach.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Podcast%20-%20Screen.png' },
-        { title: 'Player with Transcript & Comments', description: 'Volume, speed and sleep timer, plus overlays for transcript, chapters and a comment section.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Player%20-%20Chapter.png' },
+        { title: 'Two-Mode Navigation Bar', description: 'Switches between navigation and a mini player, so playback and navigation are always within reach.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Search.png' },
+        { title: 'Player with Transcript & Chapters', description: 'Volume, speed and sleep timer, plus overlays for transcript, chapters and a comment section.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Player.png' },
         { title: 'Filterable Library', description: 'A clean list view with search and filter chips for Not started, In progress and Finished.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Podcast%20App/Library.png' },
       ],
       results: [
@@ -259,7 +259,7 @@ const projectsEn: Project[] = [
       keyFeatures: [
         { title: 'Shutterspeed Collection', description: 'Capturing light and movement with the help of long and short exposures to freeze moments in time and convey motion.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Photos/New%20Shutter/IMG_5078.jpg' },
         { title: 'Street Photography', description: 'Snapshots of everyday life that document culture and life in urban settings.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Photos/Street/Ramona_Treittinger_P3_IMG_A04.jpg' },
-        { title: 'Final Project: Paint with the Camera', description: 'A comprehensive project that combines various photographic techniques to create a unique visual narrative.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Photos/Final/ShutterDrag_RamonaTreittinger_06.jpg' },
+        { title: 'Final Project: Paint with the Camera', description: 'A comprehensive project that combines various photographic techniques to create a unique visual narrative.', image: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Photos/Final/ShutterDrag_RamonaTreittinger_05.jpg' },
         
       ],
       /*results: [

@@ -48,7 +48,7 @@ export const projectsDe: Record<string, ProjectText> = {
     keyFeatures: [
       { title: 'Personalisierter Startbildschirm', description: 'Zuletzt gehörte Folgen, Neuheiten passend zu den eigenen Interessen und Video-Vorschauen mit Card-Slide-Animation.' },
       { title: 'Navigationsleiste mit zwei Modi', description: 'Wechselt zwischen Navigation und Mini-Player, so bleiben Wiedergabe und Navigation immer erreichbar.' },
-      { title: 'Player mit Transkript & Kommentaren', description: 'Lautstärke, Geschwindigkeit und Sleep-Timer, dazu Overlays für Transkript, Kapitel und Kommentare.' },
+      { title: 'Player mit Transkript & Kapiteln', description: 'Lautstärke, Geschwindigkeit und Sleep-Timer, dazu Overlays für Transkript, Kapitel und Kommentare.' },
       { title: 'Filterbare Bibliothek', description: 'Eine aufgeräumte Listenansicht mit Suche und Filter-Chips für Not started, In progress und Finished.' },
     ],
     results: [

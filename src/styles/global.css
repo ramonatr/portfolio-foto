@@ -1,5 +1,5 @@
 :root {
-  --color-bg: #eef1e8;
+  --color-bg: #f4f6f0;
   --color-bg-secondary: #e4e9dc;
   --color-bg-card: #fafbf7;
   --color-bg-card-hover: #f1f4ec;
@@ -18,6 +18,10 @@
   --color-gradient-3: #495f41;
   /* text-safe gradient stops (contrast checked) */
   --color-text-grad-light: #7d9070;
+  /* Headings: static, dark on the left, light on the right */
+  --gradient-heading: linear-gradient(90deg, var(--color-accent-hover) 0%, var(--color-text-grad-light) 100%);
+  /* Faint background grid (hero and section headers) */
+  --grid-line: rgba(73, 95, 65, 0.05);
   --color-btn-grad-light: #5f7656;
   --color-rose: #5f7656;
   --color-rose-light: #2f3f2a;
@@ -41,7 +45,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
-  background-color: #eef1e8;
+  background-color: #f4f6f0;
 }
 
 body {
@@ -72,7 +76,19 @@ img {
   width: 280px;
   height: 280px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(164, 180, 148, 0.4) 0%, rgba(164, 180, 148, 0.18) 50%, transparent 70%);
+  /* Soft falloff: many stops so the glow fades gradually from the center to the edge */
+  background: radial-gradient(
+    circle closest-side,
+    rgba(164, 180, 148, 0.4) 0%,
+    rgba(164, 180, 148, 0.36) 12%,
+    rgba(164, 180, 148, 0.29) 25%,
+    rgba(164, 180, 148, 0.21) 38%,
+    rgba(164, 180, 148, 0.14) 52%,
+    rgba(164, 180, 148, 0.08) 66%,
+    rgba(164, 180, 148, 0.035) 80%,
+    rgba(164, 180, 148, 0.01) 92%,
+    rgba(164, 180, 148, 0) 100%
+  );
   pointer-events: none;
   z-index: 9999;
   will-change: transform;
@@ -420,8 +436,8 @@ img {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(73, 95, 65, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(73, 95, 65, 0.04) 1px, transparent 1px);
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
   background-size: 60px 60px;
   z-index: 0;
   mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
@@ -668,7 +684,10 @@ img {
   font-weight: 700;
   margin-bottom: 1rem;
   text-align: center;
-  background: linear-gradient(135deg, var(--color-text) 0%, var(--color-text-secondary) 100%);
+  background: var(--gradient-heading);
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -1349,7 +1368,10 @@ img {
   font-size: clamp(2rem, 4vw, 3rem);
   font-weight: 700;
   margin-bottom: 1.5rem;
-  background: linear-gradient(135deg, var(--color-text) 0%, var(--color-accent) 100%);
+  background: var(--gradient-heading);
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -2198,11 +2220,13 @@ body::after {
   order: 2;
 }
 
-/* No frame, only soft corners (flat JPG screens get the same shape as the PNG mockups) */
+/* Thin frame with soft corners, same for PNG mockups and flat JPG screens */
 .project-detail__showcase-img {
   line-height: 0;
-  border-radius: 14px;
+  /* 20px: wide enough to also clip the PNGs' own rounded (squircle) corners */
+  border-radius: 20px;
   overflow: hidden;
+  border: 1px solid var(--color-border);
 }
 
 .project-detail__showcase-img img {
@@ -2440,6 +2464,40 @@ body::after {
   .project-detail__section h3.project-detail__gallery-head {
     margin-bottom: 2rem;
   }
+}
+
+/* Background grid like in the hero, faded out around each section header */
+.section,
+.contact,
+.project-detail__header {
+  position: relative;
+  isolation: isolate;
+}
+
+.section::before,
+.contact::before,
+.project-detail__header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 100vw;
+  height: 34rem;
+  transform: translateX(-50%);
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 60px 60px;
+  background-position: center top;
+  mask-image: radial-gradient(ellipse 55% 60% at 50% 30%, black 20%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 55% 60% at 50% 30%, black 20%, transparent 75%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.project-detail__header::before {
+  top: -6rem;
+  height: 40rem;
 }
 
 /* Mobile spacing */
