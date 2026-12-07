@@ -23,6 +23,9 @@ const LANGUAGES = [
   'Arduino',
 ];
 
+// Calm scroll speed; the durations keep both rows at roughly the same pace
+const duration = (seconds: number) => ({ animationDuration: `${seconds}s` });
+
 export default function TrustBanner() {
   const { language } = useLanguage();
   const softwareLabel = language === 'de' ? 'Software, mit der ich arbeite' : 'Overview of software I know';
@@ -35,7 +38,7 @@ export default function TrustBanner() {
     <section className="trust-banner">
       <p className="trust-banner__label">{softwareLabel}</p>
       <div className="trust-banner__track">
-        <div className="trust-banner__marquee">
+        <div className="trust-banner__marquee" style={duration(62)}>
           {softwareItems.map((item, i) => (
             <span key={`software-${i}`} className="trust-banner__item">
               {item}
@@ -45,7 +48,7 @@ export default function TrustBanner() {
       </div>
       <p className="trust-banner__label trust-banner__label--second">{languageLabel}</p>
       <div className="trust-banner__track">
-        <div className="trust-banner__marquee">
+        <div className="trust-banner__marquee" style={duration(26)}>
           {languageItems.map((item, i) => (
             <span key={`language-${i}`} className="trust-banner__item">
               {item}
