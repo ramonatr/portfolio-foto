@@ -53,6 +53,7 @@ export default function SmallProjectPage() {
               sizes="(max-width: 1240px) 100vw, 1200px"
               alt={project.title}
               fetchPriority="high"
+              style={project.heroPosition ? { objectPosition: project.heroPosition } : undefined}
             />
           ) : (
             <span>{project.title.split('—')[0].trim()}</span>

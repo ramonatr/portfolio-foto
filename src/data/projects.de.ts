@@ -276,6 +276,20 @@ export const projectsDe: Record<string, ProjectText> = {
 };
 
 export const smallProjectsDe: Record<string, Partial<SmallProject>> = {
+  'cobe-christmas-card': {
+    title: 'COBE Weihnachtskarte',
+    category: 'Printdesign · COBE',
+    overview: 'Eine Weihnachtskarte für die Mitarbeitenden und Freund:innen von COBE, dem Unternehmen, bei dem ich mein Praktikum gemacht habe.',
+    description: 'Die Karte sollte die Brand Identity von COBE in ein festliches Design übertragen. Deshalb habe ich mit den Brand Fonts von COBE und viel mit der Markenfarbe Orange gearbeitet, kombiniert mit einer verspielten Nussknacker-Illustration und weihnachtlichen Details.',
+    tags: ['Figma', 'Print', 'Branding'],
+  },
+  'cobe-coffee-label': {
+    title: 'COBE Christmas Blend – Kaffeelabel',
+    category: 'Verpackungsdesign · COBE',
+    overview: 'Ein Kaffeelabel für das Weihnachtsgeschenk von COBE an Kund:innen, zusammen mit einer Kaffeetasse.',
+    description: 'Wie die Weihnachtskarte sollte auch das Label die Brand Identity von COBE widerspiegeln. Ich habe mit den Brand Fonts von COBE gearbeitet, und die Markenfarbe Orange gibt den Ton an. Kleine Kaffee- und Weihnachtsillustrationen machen die Verpackung warm und festlich.',
+    tags: ['Figma', 'Verpackung', 'Branding'],
+  },
   'fizzle-soda': {
     title: 'Fizzle Soda – Mini-Branding-Website',
     category: 'Website · Privat',

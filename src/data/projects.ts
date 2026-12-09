@@ -52,6 +52,8 @@ export interface SmallProject {
   title: string;
   category: string;
   thumbnail: string;
+  // Which part of the hero image stays visible when it is cropped
+  heroPosition?: string;
   color: string;
   year: string;
   overview: string;
@@ -562,8 +564,9 @@ const smallProjectsEn: SmallProject[] = [
         { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/UI%20Challenges/Landing%20Page%202.jpg', caption: 'Author Page' },
         { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/UI%20Challenges/Landing%20Page%203.jpg', caption: 'Preview Page' },
       ],
-      nextProject: 'fizzle-soda',
+      nextProject: 'cobe-christmas-card',
     },
+    /* Hidden for now: Fizzle Soda
     {
       id: 'fizzle-soda',
       title: 'Fizzle Soda - Mini Branding Website',
@@ -580,6 +583,31 @@ const smallProjectsEn: SmallProject[] = [
         { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Fizzle/Frame%202.jpg', caption: 'Soda Cans - Animated with fruits on hover' },
         { src: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Fizzle/Desktop%20-%202.jpg', caption: 'Typography and Color Scheme - Animated text carousel and colorcode on hover' },
       ],
+      nextProject: 'cobe-christmas-card',
+    }, */
+    {
+      id: 'cobe-christmas-card',
+      title: 'COBE Christmas Card',
+      category: 'Print Design · COBE',
+      thumbnail: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Other/Envelope%20Mail%20Mockup.jpg',
+      color: '#E8622C',
+      year: '2026',
+      overview: 'A Christmas card for the employees and friends of COBE, the company where I did my internship.',
+      description: 'The card had to carry COBE\'s brand identity into a festive design. That is why I worked with COBE\'s brand fonts and a lot of the brand colour orange, combined with a playful nutcracker illustration and seasonal details.',
+      tags: ['Figma', 'Print', 'Branding'],
+      nextProject: 'cobe-coffee-label',
+    },
+    {
+      id: 'cobe-coffee-label',
+      title: 'COBE Christmas Blend – Coffee Label',
+      category: 'Packaging Design · COBE',
+      thumbnail: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Other/Gemini_Generated_Image_ed7eoeed7eoeed7e.jpeg',
+      heroPosition: '50% 58%',
+      color: '#E8622C',
+      year: '2026',
+      overview: 'A coffee label for COBE\'s Christmas gift to clients, given together with a coffee mug.',
+      description: 'Like the Christmas card, the label had to reflect COBE\'s brand identity. I used COBE\'s brand fonts, and the brand colour orange sets the tone. Small coffee and Christmas illustrations make the pack feel warm and festive.',
+      tags: ['Figma', 'Packaging', 'Branding'],
       nextProject: 'landing-page',
     },
     /* Hidden for now: UI Design Challenges

@@ -158,8 +158,8 @@ const en: Translations = {
     notFound: 'Project not found',
   },
   smallProjects: {
-    sectionTitle: 'Small Private Projects',
-    sectionSubtitle: 'Side projects and quick experiments: posters, visual studies and moodboards I made outside of university.',
+    sectionTitle: 'Small Projects',
+    sectionSubtitle: 'Side projects and quick experiments: posters, visual studies and moodboards.',
     viewProject: 'Open Project',
     backToProjects: '← Back to Overview',
     overview: 'Overview',
@@ -266,8 +266,8 @@ const de: Translations = {
     notFound: 'Projekt nicht gefunden',
   },
   smallProjects: {
-    sectionTitle: 'Kleine private Projekte',
-    sectionSubtitle: 'Nebenprojekte und schnelle Experimente: Poster, visuelle Studien und Moodboards, die neben der Uni entstanden sind.',
+    sectionTitle: 'Kleine Projekte',
+    sectionSubtitle: 'Nebenprojekte und schnelle Experimente: Poster, visuelle Studien und Moodboards.',
     viewProject: 'Projekt öffnen',
     backToProjects: '← Zurück zur Übersicht',
     overview: 'Überblick',

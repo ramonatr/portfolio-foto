@@ -1220,6 +1220,17 @@ img {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+/* A lone card in the last row sits centred
+   (in the main projects the lead card fills the first row on its own) */
+@media (min-width: 901px) {
+  #small-projects .projects__grid > :last-child:nth-child(odd),
+  #projects .projects__grid > .project-card--lead ~ :last-child:nth-child(even) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 2.75rem) / 2);
+  }
+}
+
 .project-card:hover {
   transform: none;
   background: var(--color-bg-card);
