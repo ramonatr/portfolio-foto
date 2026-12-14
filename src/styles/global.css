@@ -1,7 +1,7 @@
 :root {
-  --color-bg: #f4f6f0;
+  --color-bg: #fbfaf7;
   --color-bg-secondary: #e4e9dc;
-  --color-bg-card: #fafbf7;
+  --color-bg-card: #ffffff;
   --color-bg-card-hover: #f1f4ec;
   --color-text: #1f2b1c;
   --color-text-gallery: #3d4a38;
@@ -45,7 +45,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
-  background-color: #f4f6f0;
+  background-color: #fbfaf7;
 }
 
 body {
@@ -79,14 +79,14 @@ img {
   /* Soft falloff: many stops so the glow fades gradually from the center to the edge */
   background: radial-gradient(
     circle closest-side,
-    rgba(164, 180, 148, 0.4) 0%,
-    rgba(164, 180, 148, 0.36) 12%,
-    rgba(164, 180, 148, 0.29) 25%,
-    rgba(164, 180, 148, 0.21) 38%,
-    rgba(164, 180, 148, 0.14) 52%,
-    rgba(164, 180, 148, 0.08) 66%,
-    rgba(164, 180, 148, 0.035) 80%,
-    rgba(164, 180, 148, 0.01) 92%,
+    rgba(164, 180, 148, 0.24) 0%,
+    rgba(164, 180, 148, 0.216) 12%,
+    rgba(164, 180, 148, 0.174) 25%,
+    rgba(164, 180, 148, 0.126) 38%,
+    rgba(164, 180, 148, 0.084) 52%,
+    rgba(164, 180, 148, 0.048) 66%,
+    rgba(164, 180, 148, 0.021) 80%,
+    rgba(164, 180, 148, 0.006) 92%,
     rgba(164, 180, 148, 0) 100%
   );
   pointer-events: none;
