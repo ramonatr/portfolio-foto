@@ -569,7 +569,7 @@ const smallProjectsEn: SmallProject[] = [
     /* Hidden for now: Fizzle Soda
     {
       id: 'fizzle-soda',
-      title: 'Fizzle Soda - Mini Branding Website',
+      title: 'Fizzle Soda — Mini Branding Website',
       category: 'Website · Personal',
       thumbnail: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Fizzle/Mockup.jpg',
       color: '#4F46E5',
@@ -599,7 +599,7 @@ const smallProjectsEn: SmallProject[] = [
     },
     {
       id: 'cobe-coffee-label',
-      title: 'COBE Christmas Blend – Coffee Label',
+      title: 'COBE Christmas Blend — Coffee Label',
       category: 'Packaging Design · COBE',
       thumbnail: 'https://ik.imagekit.io/pspu4pme7/Portfolio/Other/Gemini_Generated_Image_ed7eoeed7eoeed7e.jpeg',
       heroPosition: '50% 58%',

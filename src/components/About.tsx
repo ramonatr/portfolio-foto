@@ -18,7 +18,6 @@ export default function About() {
                 className="about__image-photo"
               />
             </div>
-            <div className="about__image-glow" aria-hidden="true" />
           </div>
           <div className="about__content">
             {t.about.description.map((paragraph, i) => (

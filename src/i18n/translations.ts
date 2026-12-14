@@ -11,6 +11,7 @@ export interface Translations {
     greeting: string;
     name: string;
     title: string;
+    label: string;
     subtitle: string;
     cta: string;
   };
@@ -81,6 +82,7 @@ const en: Translations = {
     greeting: 'Hello, I\'m',
     name: 'Ramona',
     title: 'UX/UI Designer',
+    label: 'Ingolstadt · Open to working student roles',
     subtitle: 'I design clear digital experiences that link user needs with business goals. Through a human-centered process, I turn complex challenges into elegant, accessible products.',
     cta: 'View My Work',
   },
@@ -189,6 +191,7 @@ const de: Translations = {
     greeting: 'Hallo, ich bin',
     name: 'Ramona',
     title: 'UX/UI Designerin',
+    label: 'Ingolstadt · Offen für Werkstudentenstellen',
     subtitle: 'Ich gestalte klare digitale Erlebnisse, die Nutzerbedürfnisse und Geschäftsziele miteinander verbinden. Mit einem menschenzentrierten Ansatz mache ich komplexe Herausforderungen elegant und zugänglich.',
     cta: 'Meine Arbeiten ansehen',
   },

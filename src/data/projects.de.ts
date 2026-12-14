@@ -284,14 +284,14 @@ export const smallProjectsDe: Record<string, Partial<SmallProject>> = {
     tags: ['Figma', 'Print', 'Branding'],
   },
   'cobe-coffee-label': {
-    title: 'COBE Christmas Blend – Kaffeelabel',
+    title: 'COBE Christmas Blend — Kaffeelabel',
     category: 'Verpackungsdesign · COBE',
     overview: 'Ein Kaffeelabel für das Weihnachtsgeschenk von COBE an Kund:innen, zusammen mit einer Kaffeetasse.',
     description: 'Wie die Weihnachtskarte sollte auch das Label die Brand Identity von COBE widerspiegeln. Ich habe mit den Brand Fonts von COBE gearbeitet, und die Markenfarbe Orange gibt den Ton an. Kleine Kaffee- und Weihnachtsillustrationen machen die Verpackung warm und festlich.',
     tags: ['Figma', 'Verpackung', 'Branding'],
   },
   'fizzle-soda': {
-    title: 'Fizzle Soda – Mini-Branding-Website',
+    title: 'Fizzle Soda — Mini-Branding-Website',
     category: 'Website · Privat',
     overview: 'Ein kleines Branding-Konzept für eine fiktive Limonadenmarke, mit Experimenten zu Farbe, Typografie und UI-Animationen.',
     description: 'Beim Prototyp geht es weniger um eine fertige Website als um schnelle Ideen, Stimmung und visuelles Ausprobieren. Ziel war, meine Komfortzone zu verlassen und zu entdecken, was Figma alles kann.',
